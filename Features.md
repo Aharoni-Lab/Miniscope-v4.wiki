@@ -1,15 +1,23 @@
 # Features of the V4 Miniscope.
 
 ### Imaging through cranial window
-![](https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/features/cranial_window.PNG)
+<p align="center">
+  <img width="460" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/features/cranial_window.PNG">
+</p>
 ### Electronic focus adjustment
-![](https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/features/EWL.png)
+<p align="center">
+  <img width="460" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/features/EWL.png">
+</p>
 ### Large field of view
-![](https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/features/MiniscopeFOV_Comp_Cropped.png)
+<p align="center">
+  <img width="460" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/features/MiniscopeFOV_Comp_Cropped.png">
+</p>
 ### Acrhomatic optics
 
 ### Small footprint
-![](https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/features/Baseplate.PNG)
+<p align="center">
+  <img width="460" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/features/Baseplate.PNG">
+</p>
 ### Thin flexible coaxial cable connection
 
 ### Modular
