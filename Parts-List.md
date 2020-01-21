@@ -1,4 +1,4 @@
-The V4 Miniscope is composed of a Rigid-Flex PCB, filter set, achromatic lens set, electrowetting lens, and machined or printed body. Below outlines the details of each of these components. For details on options of how to purchase/produce these components, go to the [[Part Procurement]] page of this wiki.
+The V4 Miniscope consists of a Rigid-Flex PCB, filter set, achromatic lens set, half-ball lens, electrowetting lens, and machined or printed body. Below outlines the details of each of these components. For details on options of how to purchase/produce these components, go to the [[Part Procurement]] page of this wiki.
 
 TODO: Show exploded image of Miniscope.
 
@@ -37,9 +37,13 @@ The design files for the Miniscope housing and base plate can be found in the "M
 
 ## Optical Filters
 
-## Achromatic Lenses
+## Lenses
 
-## Electrowetting Lens
+### Achromatic Lenses
+
+### Electrowetting Lens
+
+### Half-ball Lens
 
 ## Cabling and Connectors
 
