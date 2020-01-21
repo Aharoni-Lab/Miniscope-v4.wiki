@@ -17,6 +17,10 @@ The V4 Miniscope is a significant advancement over our previously released syste
 * Still uses only a single coaxial cable (down to 0.3mm in diameter) for power, communication, and data.
 * New DAQ software
 
+The V4 Miniscope is the head-mounted miniature microscope part of the UCLA Miniscope imaging platform. The V4 Miniscope interfaces to a Miniscope DAQ Box through a thin, flexible 50Ohm coaxial cable. The Miniscope DAQ Box needs to be programmed with the V4 Minsicope DAQ firmware which can be found here. The DAQ Box then connects to a Windows computer over USB3 and the computer needs to be running the Miniscope DAQ Software.
+
+TODO: Add links to projects above
+
 <p align="center">
   <img width="600" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Miniscope-logo-w-v4-layers.PNG">
 </p>
