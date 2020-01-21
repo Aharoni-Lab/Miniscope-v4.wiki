@@ -25,7 +25,7 @@ The design files for the Miniscope housing and base plate can be found in the "M
 
 ### V4 Base Plate
 
-<img align="right" width="300" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Componets/Baseplate.PNG">
+<img align="right" width="300" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Componets/Baseplate_V4_2.PNG">
 
 <br clear=all>
 
