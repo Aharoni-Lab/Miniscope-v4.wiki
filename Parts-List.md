@@ -37,7 +37,9 @@ The design files for the Miniscope housing and base plate can be found in the "M
 
 ## Optical Filters
 
-## Lenses
+## Achromatic Lenses
+
+## Electrowetting Lens
 
 ## Cabling and Connectors
 
