@@ -7,29 +7,33 @@ The design files for the Miniscope housing and base plate can be found in the "M
 
 ### Objective Module
 
-<img align="right" width="300" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Componets/Objective_Module_V4_2.PNG">
+<img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Componets/Objective_Module_V4_2.PNG">
 
 <br clear=all>
 
 ### Excitation Module
 
-<img align="right" width="300" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Componets/Excitation_Module_V4_2.PNG">
+<img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Componets/Excitation_Module_V4_2.PNG">
 
 <br clear=all>
 
 ### Emission Module
 
-<img align="right" width="300" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Componets/Emission_Module_V4_2.PNG">
+<img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Componets/Emission_Module_V4_2.PNG">
 
 <br clear=all>
 
 ### V4 Base Plate
 
-<img align="right" width="300" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Componets/Baseplate_V4_2.PNG">
+<img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Componets/Baseplate_V4_2.PNG">
 
 <br clear=all>
 
 ## Rigid-Flex PCB
+
+<img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Componets/Rigid_Flex_PCB.PNG">
+
+<br clear=all>
 
 ## Optical Filters
 
