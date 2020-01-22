@@ -4,6 +4,7 @@ TODO: Add assembly video tutorial
 
 ## Tips Before Getting Started
 * Keep lenses, filters, and imaging sensor as clean as possible. Use lint free filter paper or Kimwipes for cleaning if needed. Optical surfaces closer to the image and object planes are the most critical to keep clean.
+* Try not to kink the flexibly portions of the Rigid-Flex PCB. All bends should be smooth and gentle.
 * The coated side of filters and dichroics should always face towards incoming light.
 * The less curved side of a lens should face toward the side of light with the steeper angle. For the V4 Minsicope, this means the flatter side of the lenses in the Objective Module should face toward the brain and the tube lens inside the Emission Module should face toward the imaging sensor.
 * We suggest using self-threading M1 screws for assembling the body. Make sure to not over tighten these screws and risk stripping the threading.
@@ -70,5 +71,11 @@ Our glue of choice for this step is Norland 68 as it bonds well to plastic and P
 **Step 11b: Place the electrowetting lens on top of the flex cable in the top pocket of the Objection Module.**
 
 **Step 11c: Sandwich the electrowetting lens in between the 2 circles of the Rigid-Flex PCB and screw the Objective Module onto the Emission Module.**
+
+### Step: 12: Glue/Epoxy the MCU/BNO and Serializer/Power postions of the Rigid-Flex PCB to the Miniscope housing
+
+We are just about there! All that is left is to bend down the remaining floating sides of the Rigid-Flex and secure them to the Miniscope body. The MCU/BNO should be attached especially securely as it hold the head orientation sensor and we don't want that wiggling around when the animal moves. The Serializer/Power portion of the Rigid-Flex PCB can get pretty warm and some glues will not maintain a hold at these temperatures. 
+
+TODO: Add pictures for all these steps.
 
 
