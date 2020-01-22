@@ -169,17 +169,33 @@ Hirose sells other U.FL connectors that will also work, some that come already c
 <img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Componets/Coax2SMA_Connector.PNG">
 
 One end of the coax cable will connect to the V4 Minsicopes, the other end needs to have an SMA connector so it can connect to the Minsicope DAQ Box. There are many ways of connectorizing a coax cable with an SMA connector but since you will likely be using thin, less standard coax cables, we have designed a simple PCB to help facilitate this connectoriztion. You can find the PCB here:
+
 <a href="https://oshpark.com/shared_projects/xtQGQ32E"><img src="https://oshpark.com/assets/badge-5b7ec47045b78aef6eb9d83b3bac6b1920de805e9a0c227658eac6e19a045b9c.png" alt="Order from OSH Park"></img></a>
+
+You will also need a side mount SMA connector:
+
+Vendor: Digikey
+Part Number: CONSMA013.062-ND
 
 <br clear=all>
 
-
-
 ## Other Items
 
-Screws
-Epoxy
-Glue
+### Screws
+You will need both M1 self-threading screws for assembling the Miniscope and 00-80 set screws for the base plate locking mechanism. These can be found from a lot of vendors but we suggestion using:
+
+Quantity | Vendor | Part Number | Description
+--- | --- | --- | --- 
+3 | McMaster Carr or similar | [96817a704](https://www.mcmaster.com/96817a704) | Thread-Forming Screws for Thin Plastic 18-8 Stainless Steel, M1 Size, 3 mm Long
+1 | McMaster Carr or similar | [92311A051](https://www.mcmaster.com/92311a051) | 00-80 Set Screw
+
+### Glue/Epoxy
+
+We glue/epoxy the Rigid-Flex PCB onto the Miniscope. While modifications can be made to mount the Rigid-Flex PCB with screws and/or brackets, glue/epoxy has worked well for us it can completely seal the image sensor area and can also be removed if replacing or repairing parts is needed. Generally try to avoid using Cyanoacrolate glues (super glues) as they can cause plastics to become brittle and out-gas a hazy coating over optical surfaces. That being said, Loctite 444 has worked well as long as it is allowed to cure in an open space for a few days. We suggest using the follow (slightly ordered by our preference):
+* UV curable optical glue (Norland 68)
+* PCB potting epoxy
+* 2 part general purpose epoxies
+* Loctite 444 with compatible Accelorator
 
 ## Additional Tools
 
