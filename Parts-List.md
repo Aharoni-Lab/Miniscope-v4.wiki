@@ -75,14 +75,29 @@ The design files for the Miniscope housing and base plate can be found in the "M
 
 ### Half-ball Lens
 
-<img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Componets/Half_Ball_lens.PNG">
+<img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Componets/Half_Ball_Lens.PNG">
 
 <br clear=all>
 
 ## Cabling and Connectors
 
-Coax
-U.FL
+### Coaxial Cable
+
+<img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Componets/Coax_Cable.PNG">
+
+<br clear=all>
+
+### Coax to SMA Connector
+
+<img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Componets/Coax2SMA_Connector.PNG">
+
+<br clear=all>
+
+### Hirose U.FL Connector
+
+<img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Componets/Hirose_U_FL_Connector.PNG">
+
+<br clear=all>
 
 ## Other Items
 
@@ -91,3 +106,7 @@ Epoxy
 Glue
 
 ## Additional Tools
+
+Torx
+UV curing gun?
+Filter paper or Kim Wipes
