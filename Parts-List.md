@@ -33,6 +33,8 @@ The design files for the Miniscope housing and base plate can be found in the "M
 
 <img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Componets/Rigid_Flex_PCB.PNG">
 
+More details can be found on the [[Rigid Flex PCB]] page.
+
 <br clear=all>
 
 ## Optical Filters
