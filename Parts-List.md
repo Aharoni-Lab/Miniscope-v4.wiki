@@ -55,7 +55,7 @@ The KiCad, BOM, gerbers, and Pick and Place files are provided in this repositor
 
 Quantity | Vendor | Part Number | Description
 --- | --- | --- | --- 
-1 | Chroma | ET470/40x | Excitation filter diced to 4mm x 4mm
+1 | Chroma | ET470/40x | Diced to 4mm x 4mm
 
 <br clear=all>
 
