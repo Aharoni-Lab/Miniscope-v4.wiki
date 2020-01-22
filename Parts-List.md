@@ -61,7 +61,7 @@ More details can be found on the [[Rigid Flex PCB]] page.
 
 ### Achromatic Lenses
 
-<img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Componets/Lens_Ach_3mm.PNG">
+<img align="right" width="150" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Componets/Lens_Ach_3mm.PNG">
 
 <br clear=all>
 
