@@ -55,11 +55,16 @@ Make sure the emission filter does not fall out during this process. Make sure t
 
 **We suggest before gluing, to turn on the Miniscope and image your surroundings to check to make sure the emission filter and imaging sensor are free of dirt. In this configuration, the Miniscope should be able to image objects (remember it is only seeing the filtered wavelengths the emission filter is passing) far away from it so just hold it up to room lights, or a computer monitor for testing.**
 
-If you need to clean the surface of the imaging sensor please look up proper imaging sensor cleaning techniques so that you do not leave any residue on the glass. TODO: Add link to sensor cleaning tutorial.
+If you need to clean the surface of the imaging sensor please look up proper imaging sensor cleaning techniques so that you do not leave any residue on the glass. 
+
+TODO: Add link to sensor cleaning tutorial.
 
 Our glue of choice for this step is Norland 68 as it bonds well to plastic and PCBs and is UV curable in seconds. You can also use PCB potting compound if you have more patience. We have also had success with 2-part epoxies and even Loctite 444 plus its compatible accelerator. It is key to use a pretty viscous glue here as you do not want any seeping onto the imaging sensor. 
 
-### Step 11: Mount the electrowetting lens between the Object and Emission Modules. **This is the most difficult step so take your time**.
+### Step 11: Mount the electrowetting lens between the Object and Emission Modules. 
+
+**This is the most difficult step so take your time**.
+
 **Step 11a: Place the electrowetting lens flex cable portion of the Rigid-Flex PCB in the top cutout of the Objection Module.**
 
 **Step 11b: Place the electrowetting lens on top of the flex cable in the top pocket of the Objection Module.**
