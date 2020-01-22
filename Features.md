@@ -25,3 +25,5 @@
 ### Thin flexible coaxial cable connection
 
 ### Modular
+
+### Absolute Head Orientation Sensor
