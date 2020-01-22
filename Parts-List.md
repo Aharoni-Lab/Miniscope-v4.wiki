@@ -41,9 +41,9 @@ The base plate provides a rigid mount on the animal's skull for the Miniscope to
 
 <img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Componets/Rigid_Flex_PCB.PNG">
 
-
-
-More details can be found on the [[Rigid Flex PCB]] page.
+The Rigid-Flex PCB holds all the on-board electronics needed for the V4 Miniscope. It contains a U.FL coax connector, voltage regulators, serializer, CMOS imaging sensor, BNO055 head orientation sensor, microcontroller, excitation LED and driver, and electrowetting lens driver. If you need to do any soldering rework on this board, it should be baked at 120 degrees C for at least 2 hours before hand.
+ 
+The KiCad, BOM, gerbers, and Pick and Place files are provided in this repository. More details can be found on the [[Rigid Flex PCB]] page.
 
 <br clear=all>
 
@@ -52,6 +52,10 @@ More details can be found on the [[Rigid Flex PCB]] page.
 ### Excitation Filter
 
 <img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Componets/Filter_4mmx4mm_Excitation.PNG">
+
+Quantity | Vendor | Part Number | Description
+--- | --- | --- | --- 
+1 | Chroma | ET470/40x | Excitation filter diced to 4mm x 4mm
 
 <br clear=all>
 
