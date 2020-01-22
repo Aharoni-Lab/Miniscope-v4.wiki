@@ -12,6 +12,10 @@ TODO: Add assembly video tutorial
 
 ## Assembly Steps
 
+### Step 0: Make sure the following is done before assembly
+
+* Make sure the on-board microcontroller has been programmed with the more recent MCU firmware (located in this repository). If you get a pre-assembled and tested Rigid-Flex PCB the MCU should already be programmed and ready to go.
+
 ### Step 1: Visual inspection of parts.
 
 ### Step 2: Press-fit of the 4mm diameter achromatic tube lens into the Emission Module.
