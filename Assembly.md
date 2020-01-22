@@ -35,4 +35,34 @@ This lens has the tendency to fall out during 'Step 6' so be careful. If when im
 
 ### Step 7: Press-fit two 3mm diameter achromatic lenses into the Objective Module.
 
-The less curved side of these lenses should both face down towards where the brain will end up being. By mix and matching the focal lengths of these lenses, you are able to choose a range of working distances and field-of-view sizes. More information on this can be found on the [[Lens Configurations]] page.
+The less curved side of these lenses should both face down towards where the brain will end up being. We usually set each lens on filter paper on a table and then press the Objective Module onto the lens. Do this twice and you will have both lenses pressed into the Objective Module with the bottom lens flush with the bottom of the Objective. 
+
+By mix and matching the focal lengths of these lenses, you are able to choose a range of working distances and field-of-view sizes. More information on this can be found on the [[Lens Configurations]] page.
+
+### Step 8: Screw the excitation LED portion of the Rigid-Flex PCB onto the Excitation Module using two M1 screws.
+
+This will act as a rigid mount for the Rigid-Flex PCB, making the remaining steps a bit easier.
+
+### Step 9: Place the 4mm x 4mm x 1mm emission filter into the pocket at the top of the Emission Module.
+
+The coated surface should be facing away from where the image sensor will go. In other words, it should face down towards the rest of the optics you have mounted in the Miniscope. It is important to keep both surfaces of this filter clean as any dust or debris will should up reasonably clearly when imaging. 
+
+### Step 10: Glue/Epoxy the CMOS imaging sensor part of the Rigid-Flex PCB to the top of the Emission Module.
+
+Clean the surfaces of the Miniscope housing and PCB with a little bit of alcohol to remove any dirt or oils that would inhibit bonding.
+
+Make sure the emission filter does not fall out during this process. Make sure to remove the protective plastic film on the CMOS imaging sensor before doing this. It is very important to keep the glass of the imaging sensor very clean here as any dirt or debris will show up clearly when imaging. 
+
+**We suggest before gluing, to turn on the Miniscope and image your surroundings to check to make sure the emission filter and imaging sensor are free of dirt. In this configuration, the Miniscope should be able to image objects (remember it is only seeing the filtered wavelengths the emission filter is passing) far away from it so just hold it up to room lights, or a computer monitor for testing.**
+
+If you need to clean the surface of the imaging sensor please look up proper imaging sensor cleaning techniques so that you do not leave any residue on the glass. TODO: Add link to sensor cleaning tutorial.
+
+Our glue of choice for this step is Norland 68 as it bonds well to plastic and PCBs and is UV curable in seconds. You can also use PCB potting compound if you have more patience. We have also had success with 2-part epoxies and even Loctite 444 plus its compatible accelerator. It is key to use a pretty viscous glue here as you do not want any seeping onto the imaging sensor. 
+
+### Step 11a: Place the electrowetting lens flex cable portion of the Rigid-Flex PCB in the top cutout of the Objection Module.
+
+### Step 11b: Place the electrowetting lens on top of the flex cable in the top pocket of the Objection Module.
+
+### Step 11c: Sandwich the electrowetting lens in between the 2 circles of the Rigid-Flex PCB and screw the Objective Module onto the Emission Module.
+
+
