@@ -37,13 +37,47 @@ The design files for the Miniscope housing and base plate can be found in the "M
 
 ## Optical Filters
 
+### Excitation Filter
+
+<img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Componets/Filter_4mmx4mm_Excitation.PNG">
+
+<br clear=all>
+
+### Emission Filter
+
+<img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Componets/Filter_4mmx4mm_Emission.PNG">
+
+<br clear=all>
+
+### Dichroic
+
+<img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Componets/Filter_4mmx6mm_Dichroic.PNG">
+
+<br clear=all>
+
 ## Lenses
 
 ### Achromatic Lenses
 
+<img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Componets/Lens_Ach_3mm.PNG">
+
+<br clear=all>
+
+<img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Componets/Lens_Ach_4mm.PNG">
+
+<br clear=all>
+
 ### Electrowetting Lens
 
+<img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Componets/EWL_A25H.PNG">
+
+<br clear=all>
+
 ### Half-ball Lens
+
+<img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Componets/Half_Ball_lens.PNG">
+
+<br clear=all>
 
 ## Cabling and Connectors
 
