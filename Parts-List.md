@@ -3,11 +3,13 @@ The V4 Miniscope consists of a Rigid-Flex PCB, filter set, achromatic lens set, 
 TODO: Show exploded image of Miniscope.
 
 ## Machined or Printer Parts
-The design files for the Miniscope housing and base plate can be found in the "Miniscope-v4-Body-Parts" folder of this repository. The files are saved as both Fusion 360 design files and as STL files. We generally suggest you have the 3 body parts of the Miniscope machined out of Delrin (see [[Part Procurement]] for more details) but we have also had a lot of success 3D printing them using the Formlabs Form3 printer and their black resin. We suggest the base plate be machined out of Aluminum but this can also be made out of plastic or 3D printed on a Form3 printer but will be slightly less supportive. Below is a description of these parts:
+The design files for the Miniscope housing and base plate can be found in the "Miniscope-v4-Body-Parts" folder of this repository. The files are saved as both Fusion 360 design files and as STL files. We generally suggest you have the 3 body parts of the Miniscope machined out of Delrin (see [[Part Procurement]] for more details) but we have also had a lot of success 3D printing them using the Formlabs Form3 printer and their black resin. We suggest the base plate be machined out of Aluminum but this can also be made out of plastic or 3D printed on a Form3 printer but will be slightly less supportive. These components have been designed to be modular, allowing researchers to swap them in and out depending on the features needed. Below is a description of these parts:
 
 ### Objective Module
 
 <img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Componets/Objective_Module_V4_2.PNG">
+
+The Objective Module fits two 3mm diameter achromatic lenses along with an electrowetting lens. Combined, the optics of the Objective Module act similar to a table-top objective. If you are familiar with the V3 Miniscope, this lens stack replaces the 2mm diameter Objective GRIN lens previously used and has the added benefits of less chromatic aberration, larger FOV, longer working distance, and electronic focusing.
 
 <br clear=all>
 
@@ -15,11 +17,15 @@ The design files for the Miniscope housing and base plate can be found in the "M
 
 <img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Componets/Excitation_Module_V4_2.PNG">
 
+The Excitation Module holds the mount for the excitation LED, excitation filter, and attaches to the side of the Emission Module. It also acts as a cover plate for the dichroic in the Emission Module.
+
 <br clear=all>
 
 ### Emission Module
 
 <img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Componets/Emission_Module_V4_2.PNG">
+
+The Emission Module acts as the central body of the V4 Miniscope. It holds a dichroic, half-ball lens, and achromatic tube lens. 
 
 <br clear=all>
 
@@ -27,11 +33,15 @@ The design files for the Miniscope housing and base plate can be found in the "M
 
 <img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Componets/Baseplate_V4_2.PNG">
 
+The base plate provides a rigid mount on the animal's skull for the Miniscope to attach to. It uses a 00-80 set screw to fix the Miniscope in place while imaging. It is important that the fit between the base plate and Miniscope is a slip fit with minimal gap. When the Miniscope is locked in place, the corner opposite the set screw should not make contact with the base plate. Instead the 2 side walls on either side of the corner make contact between the Miniscope and base plate and provide stable support.
+
 <br clear=all>
 
 ## Rigid-Flex PCB
 
 <img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Componets/Rigid_Flex_PCB.PNG">
+
+
 
 More details can be found on the [[Rigid Flex PCB]] page.
 
