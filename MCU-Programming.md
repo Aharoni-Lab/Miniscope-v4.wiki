@@ -2,7 +2,7 @@ The Rigid-Flex PCB has an Atmel 8-bit Microcontroller on-board which controls th
 
 ## MCU Programming Steps
 
-<img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/PCB/Rigid_Flex_PCB_MCU_Highlighted.PNG">
+<img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/PCB/Rigid_Flex_PCB_MCU_Highlighted.png">
 
 The MCU is located on the back side of the board circled in red to the right. On the top side of this portion of the Rigid-Flex PCB is a 6 pad In System Programming (ISP) header which we will use to program the MCU. These pads are 50 mils apart and designed to be used with a 3 x 2 50mil Pogo Pin connector.
 
@@ -14,7 +14,7 @@ Power up the PCB. This can either be done by just supplying 5Vs over the coax ca
 
 ### Step 2: Connect to the ISP header
 
-<img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/PCB/ISP.PNG">
+<img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/PCB/ISP.png">
 
 We suggest making a custom 3 x 2 Pogo Pin connector which will allow you to make contact with the ISP head by just pressing down the Pogo Pin connector. You can also temporarily solder wires to these 6 pads but will need to bake the PCB at 120 degrees C for at least 2 hours ahead of time. The ISP header layout can be seen on the right.
 
