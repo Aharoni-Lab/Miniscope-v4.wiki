@@ -92,9 +92,14 @@ The V4 Miniscope uses all off the shelf lenses. The design no longer relies on a
 
 <img align="right" width="150" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Componets/Lens_Ach_3mm.PNG">
 
-<br clear=all>
-
 <img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Componets/Lens_Ach_4mm.PNG">
+
+Three achromatic lenses make up the majority of the optical imaging path. Two of these lenses are 3mm diameter lenses and sit in the Objective Module, the third is a 4mm lens in the Emission Module and acts as a focusing tube lens. By mix and matching the focal lengths of the two lenses in the Objective Module, a range of working distances and fields-of-view can be achieved. For more information on that visit the [[Lens Configurations]] page. Below outlines the standard configuration which achieves single cell resolution, ~1mm diameter FOV, and ~1mm working distance:
+
+Quantity | Vendor | Part Number | Description
+--- | --- | --- | --- 
+2 | Edmund Optics | [45-089](https://www.edmundoptics.com/p/3mm-dia-x-6mm-fl-mgfsub2sub-coated-achromatic-doublet-lens/5580/) | 3mm diameter, 6mm FL achromat used in the objective module
+1 | Edmund Optics | [63-691](https://www.edmundoptics.com/p/4mm-dia-x-10mm-fl-mgfsub2sub-coated-achromatic-doublet-lens/18408/)| 4mm diameter, 10mm FL achromat used in the emission module
 
 <br clear=all>
 
