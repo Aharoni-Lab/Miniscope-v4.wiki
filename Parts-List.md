@@ -49,13 +49,16 @@ The KiCad, BOM, gerbers, and Pick and Place files are provided in this repositor
 
 ## Optical Filters
 
+The majority of the documentation for the V4 Minsicope is centered around imaging neural activity using GCaMP. That being said, by swapping out the LED and filter set, the Miniscope is capable of imaging most fluorophores. Most filter manufacturers can dice any of their filters to custom sizes, just remember the standard V4 Miniscope design was designed to work with 1mm thick filters. Thinner or thicker filters might require additional modification.
+
 ### Excitation Filter
 
 <img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Componets/Filter_4mmx4mm_Excitation.PNG">
 
-Quantity | Vendor | Part Number | Description
---- | --- | --- | --- 
-1 | Chroma | ET470/40x | Diced to 4mm x 4mm
+The excitation filter is a 4mm x 4mm x 1mm band-pass optical filter used to narrow the spectrum of the excitation LED. For exciting GCaMP's we suggest using:
+* Vender: Chroma
+* Part Number: ET470/40x
+* Note: Diced to 4mm x 4mm in size
 
 <br clear=all>
 
@@ -63,15 +66,27 @@ Quantity | Vendor | Part Number | Description
 
 <img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Componets/Filter_4mmx4mm_Emission.PNG">
 
+The emission filter is a 4mm x 4mm x 1mm long-pass or band-pass optical filter used to block out any remaining excitation light from the imaging sensor. For imaging GCaMP's fluorescence we suggest using:
+* Vender: Chroma
+* Part Number: ET525/50m
+* Note: Diced to 4mm x 4mm in size
+
 <br clear=all>
 
 ### Dichroic
 
 <img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Componets/Filter_4mmx6mm_Dichroic.PNG">
 
+The dichroic is a 6mm x 4mm x 1mm  filter used to reflect short, excitation wavelengths and pass longer, emission wavelengths. For imaging GCaMP's fluorescence we suggest using:
+* Vender: Chroma
+* Part Number: T495lpxr
+* Note: Diced to 6mm x 4mm in size
+
 <br clear=all>
 
 ## Lenses
+
+The V4 Miniscope uses all off the shelf lenses. The design no longer relies on an objective GRIN lens which improves abberations, field-of-view, working distance, customization, and removes any issues with procuring GRIN lenses.
 
 ### Achromatic Lenses
 
