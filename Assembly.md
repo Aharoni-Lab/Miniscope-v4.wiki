@@ -8,7 +8,7 @@ TODO: Add assembly video tutorial
 * The coated side of filters and dichroics should always face towards incoming light.
 * The less curved side of a lens should face toward the side of light with the steeper angle. For the V4 Minsicope, this means the flatter side of the lenses in the Objective Module should face toward the brain and the tube lens inside the Emission Module should face toward the imaging sensor.
 * We suggest using self-threading M1 screws for assembling the body. Make sure to not over tighten these screws and risk stripping the threading.
-* Avoid using most types of Cyanoacrylates (super glue) as these can off-gas and coat the optics in a hazy white film. Also, some Cyanoacrylates can cause Delrin to become brittle. We have found that some Cyanoacrylates designed for PCBs work well but you need to leave the Miniscope in the open air for a few days for the glue to completely off-gas.
+* Avoid using most types of Cyanoacrylates (super glue) as these can off-gas and coat the optics in a hazy white film. Also, some Cyanoacrylates can cause Delrin to become brittle. We have found that some Cyanoacrylates designed for PCBs work well but you need to leave the Miniscope in the open air for a few days for the glue to completely off-gas. See [[MCU Programming]].
 
 ## Assembly Steps
 
