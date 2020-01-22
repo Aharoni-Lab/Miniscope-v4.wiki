@@ -59,10 +59,11 @@ If you need to clean the surface of the imaging sensor please look up proper ima
 
 Our glue of choice for this step is Norland 68 as it bonds well to plastic and PCBs and is UV curable in seconds. You can also use PCB potting compound if you have more patience. We have also had success with 2-part epoxies and even Loctite 444 plus its compatible accelerator. It is key to use a pretty viscous glue here as you do not want any seeping onto the imaging sensor. 
 
-### Step 11a: Place the electrowetting lens flex cable portion of the Rigid-Flex PCB in the top cutout of the Objection Module.
+### Step 11: Mount the electrowetting lens between the Object and Emission Modules. **This is the most difficult step so take your time**.
+**Step 11a: Place the electrowetting lens flex cable portion of the Rigid-Flex PCB in the top cutout of the Objection Module.**
 
-### Step 11b: Place the electrowetting lens on top of the flex cable in the top pocket of the Objection Module.
+**Step 11b: Place the electrowetting lens on top of the flex cable in the top pocket of the Objection Module.**
 
-### Step 11c: Sandwich the electrowetting lens in between the 2 circles of the Rigid-Flex PCB and screw the Objective Module onto the Emission Module.
+**Step 11c: Sandwich the electrowetting lens in between the 2 circles of the Rigid-Flex PCB and screw the Objective Module onto the Emission Module.**
 
 
