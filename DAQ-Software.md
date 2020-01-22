@@ -1,1 +1,1 @@
-Software
+The newest version of the Miniscope DAQ software can be found at the [Miniscope DAQ QT Software Github Repository](https://github.com/Aharoni-Lab/Miniscope-DAQ-QT-Software).
