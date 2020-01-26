@@ -27,4 +27,12 @@ Most users do not have a need to modify the DAQ and would prefer directly purcha
 
 ## V4 Miniscope Components
 
+### Full V4 Miniscope Assembly Kit Options
+
+We have be working with the Open Ephys Production Site (OEPS) to put together a V4 Miniscope Assembly Kit that contains everything you need to build a V4 Miniscope. Importantly, all components in this Assembly Kit are initially vetted by the Miniscope Team and fully validated and tested by OEPS. They have put in great effort to keeping the cost of the Assembly Kit down while still being able to back the Kits with part replacement and support. **They are in the process of rolling out access to these Assembly Kits and we will put links to them and related parts as they become available in early 2020.**
+
+We would highly recommend this option as the Assembly Kit has the backing of OEPS, you will be supporting open-source distribution, you only need to go to one vendor for everything needed, and the components in the kit have been vetted by the Miniscope Team.
+
+
+
 ## Helpful Tools
