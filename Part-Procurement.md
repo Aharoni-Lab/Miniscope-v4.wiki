@@ -45,27 +45,37 @@ This repository contains the KiCad design files, gerbers, BOM, and pick and plac
 
 ### Individual Components: Miniscope Body Parts
 
-The Miniscope body is composed of an
+The Miniscope body is composed of:
  
-Quantity| Part Name
---- | ---
-1 | Objective Module
-1 | Emission Module
-1 | Excitation Module
-1 | Objective Module Sleeve (optional)
+Quantity | Part Name | Material
+--- | --- | ---
+1 | Objective Module | Delrin
+1 | Emission Module | Delrin
+1 | Excitation Module | Delrin
+1 | Objective Module Sleeve (optional) | Aluminum
 
 In addition you will need V4 Miniscope base plates for mounting the Miniscope to the animal's skull. There are two variants of the base plate, one requiring an Aluminum Objective Module Sleeve.
 
-Quantity| Part Name
---- | ---
-+1 | Miniscope V4 Base Plate Variant 1
-+1 | Miniscope VR Base Plate Varaint 2 (this one is used in conjunction with the Objective Module Sleeve)
+Quantity | Part Name (You need one of the two variants below) | Material
+--- | --- | ---
++1 | Miniscope V4 Base Plate Variant 1 | Aluminum
++1 | Miniscope VR Base Plate Varaint 2 (this one is used in conjunction with the Objective Module Sleeve) | Aluminum
 
 Fusion and .STL files are included in this repository. It you get these machined yourself, you need to make sure the fit of the 3mm and 4mm lenses are a press-fit. You also need to make sure the base plate fit is a slip-fit.
 
 We recommend getting these parts machined by Shylo Stiteler (shylostiteler@gmail.com) as he is very familiar with the Miniscope project, understand the fit and finish requirements, and produces exceptional parts.
 
+**3D Printing Options:** We recommend getting these parts machined out of Delrin and Aluminum but we have also had decent success 3D printing them on a Formlabs Form3 printer using their black resin. The main downside here is the parts are more brittle and less flexible than Delrin, slightly poorer at blocking lights, and less rigid than machined Aluminum.
+
 ### Individual Components: Glass Lenses
+
+We have tested the V4 Miniscope using lenses from Edmund Optics. Below is the standard optical stack for the V4 Miniscope. It will result in ~1mm field-of-view diameter and ~1mm working distance. For other lens stack options visit the [[Lens Configurations]] page.
+
+Quantity | Vendor | Part Number | Description
+--- | --- | --- | ---
+2 | Edmund Optics | [45-089](https://www.edmundoptics.com/p/3mm-dia-x-6mm-fl-mgfsub2sub-coated-achromatic-doublet-lens/5580/) | 3mm diameter, 6mm FL achromat used in the objective module
+1 | Edmund Optics | [63-691](https://www.edmundoptics.com/p/4mm-dia-x-10mm-fl-mgfsub2sub-coated-achromatic-doublet-lens/18408/)| 4mm diameter, 10mm FL achromat used in the emission module
+1 | Edmund Optics | [47-269](https://www.edmundoptics.com/p/30mm-diameter-n-bk7-half-ball-lens/7289/)| 3.0mm Diameter, N-BK7 Half-Ball Lens
 
 ### Individual Components: Electrowetting Lens
 
