@@ -33,11 +33,37 @@ We have be working with the Open Ephys Production Site (OEPS) to put together a 
 
 We would highly recommend this option as the Assembly Kit has the backing of OEPS, you will be supporting open-source distribution, you only need to go to one vendor for everything needed, and the components in the kit have been vetted by the Miniscope Team.
 
+---
+
 **If you want to procure V4 Miniscope components individually, see below:**
 
 ### Individual Components: Rigid-Flex PCB
 
+The Rigid-Flex PCB of the V4 Miniscope is definitely the most difficult item to source for the system. We are working on finding distribution sources that will keep this PCB in stock at reasonable pricing and expect the PCB to start to become available by the end of February 2020.
+
+This repository contains the KiCad design files, gerbers, BOM, and pick and place files if you want to get the Rigid-Flex PCB fabricated and assembled yourself. More information on its specifications can be found on the [[Rigid-Flex PCB]] page.
+
 ### Individual Components: Miniscope Body Parts
+
+The Miniscope body is composed of an
+ 
+Quantity| Part Name
+--- | ---
+1 | Objective Module
+1 | Emission Module
+1 | Excitation Module
+1 | Objective Module Sleeve (optional)
+
+In addition you will need V4 Miniscope base plates for mounting the Miniscope to the animal's skull. There are two variants of the base plate, one requiring an Aluminum Objective Module Sleeve.
+
+Quantity| Part Name
+--- | ---
++1 | Miniscope V4 Base Plate Variant 1
++1 | Miniscope VR Base Plate Varaint 2 (this one is used in conjunction with the Objective Module Sleeve)
+
+Fusion and .STL files are included in this repository. It you get these machined yourself, you need to make sure the fit of the 3mm and 4mm lenses are a press-fit. You also need to make sure the base plate fit is a slip-fit.
+
+We recommend getting these parts machined by Shylo Stiteler (shylostiteler@gmail.com) as he is very familiar with the Miniscope project, understand the fit and finish requirements, and produces exceptional parts.
 
 ### Individual Components: Glass Lenses
 
