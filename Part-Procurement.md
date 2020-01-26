@@ -4,4 +4,12 @@ In this repository we have included everything you need to source, fabricate, an
 
 # Part Procurement Guide
 
-If you follow this guide, 
+By the time you reach the end of this guide, you will have ordered or purchased everything needed to assemble and use a V4 Miniscope. 
+
+## Computer
+
+## Miniscope DAQ PCB/Box
+
+## V4 Miniscope Components
+
+## Helpful Tools
