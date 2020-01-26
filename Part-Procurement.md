@@ -8,7 +8,22 @@ By the time you reach the end of this guide, you will have ordered or purchased 
 
 ## Computer
 
+Requirements and suggestions:
+* Currently the [Miniscope DAQ Software](https://github.com/Aharoni-Lab/Miniscope-DAQ-QT-Software) runs on Windows. The software has been written in QT and uses OpenCV, therefore it likely can be built for other operating systems without too much effort.
+* Requires a USB3 port
+* The number of cores/threads needed to run the Miniscope Software will depend on the number of devices you plan on streaming data from and the data compression you plan on using. For light loads, a mid-priced laptop or better should be fine. 
+* We generally use either a Microsoft Book or MacBook Pro running Windows through Bootcamp.
+* If you do not need portability in your computer, a standard desktop should be able to handle the Miniscope Software without issue.
+
 ## Miniscope DAQ PCB/Box
+
+A Miniscope connects to a computer through a Miniscope DAQ PCB/Box. We are in the process of developing new Miniscope DAQs but currently you will use the already released Miniscope DAQ (Version 3.x) for the V4 Miniscope. This means that if your lab currently uses Miniscopes, you just need to upload new [Miniscope DAQ Firmware](https://github.com/Aharoni-Lab/Miniscope-DAQ-Cypress-firmware) to the DAQ to enable V4 Miniscope support.
+
+The Github Repo for the Miniscope DAQ v3.2 can be found [here](https://github.com/daharoni/Miniscope_DAQ_PCB). This is only needed if you plan on fabricating, assembling, or modifying the DAQ yourself.
+
+Most users do not have a need to modify the DAQ and would prefer directly purchasing an assembled, programmed, and tested Miniscope DAQ. Below are link(s) to distribution companies that keep a stock of fully assembled Miniscope DAQs:
+
+* [Miniscope DAQ PCB from LabMaker](https://www.labmaker.org/collections/neuroscience/products/daq-pcb). LabMaker also sells a Miniscope DAQ in a box for substantially more. We suggest only getting the assembled and tested PCB from them and find a Miniscope DAQ box elsewhere. One place to get a 3D printed DAQ box is [here](https://www.shapeways.com/product/W36FP33SB/daq-box-fpd-linkv3-2).
 
 ## V4 Miniscope Components
 
