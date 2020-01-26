@@ -31,9 +31,29 @@ The Emission Module acts as the central body of the V4 Miniscope. It holds a dic
 
 ### V4 Base Plate
 
-<img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Componets/Baseplate_V4_2.PNG">
-
 The base plate provides a rigid mount on the animal's skull for the Miniscope to attach to. It uses a 00-80 set screw to fix the Miniscope in place while imaging. It is important that the fit between the base plate and Miniscope is a slip fit with minimal gap. When the Miniscope is locked in place, the corner opposite the set screw should not make contact with the base plate. Instead the 2 side walls on either side of the corner make contact between the Miniscope and base plate and provide stable support.
+
+<br clear=all>
+
+
+There are two variants of the Miniscope V4 Base Plate:
+* Variant 1 is designed to be used with the Objective Module as is. The advantage of Variant 1 is it is a simpler design an could result in a base plate 1mm smaller than Variant 2. 
+
+<img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Componets/Baseplate_V4_2_Var_1.PNG">
+
+<br clear=all>
+
+* Variant 2 is designed to be used with an Objective Module that has the Objective Module Sleeve mounted to it. The advantage of Variant 2 is the physical mounting of the Minsicope into the base plate is now Aluminum on Aluminum not Aluminum on plastic. In addition, Variant 2 can use a cone point set screw which will register the Miniscope in the base plate as the set screw is tightened.
+
+<img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Componets/Baseplate_V4_2_Var_2.PNG">
+
+<br clear=all>
+
+### Objective Module Sleeve (Optional)
+
+<img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Componets/Objective_Module_Sleeve.PNG">
+
+The Objective Module Sleeve is an option Aluminum sleeve the can be press-fit or glued onto the bottom portion of the Objective Module. When added to the Objective Module you must use Variant 2 of the base plate. This sleeve along with a cone point set screw provides additional rigidity, repeat-ability, and longevity to the Miniscope mounting mechanism.
 
 <br clear=all>
 
