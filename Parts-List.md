@@ -51,7 +51,7 @@ There are two variants of the Miniscope V4 Base Plate:
 
 ### Objective Module Sleeve (Optional)
 
-<img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Componets/Objective_Module_Sleeve.PNG">
+<img align="right" width="150" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Componets/Objective_Module_Sleeve.PNG">
 
 The Objective Module Sleeve is an option Aluminum sleeve the can be press-fit or glued onto the bottom portion of the Objective Module. When added to the Objective Module you must use Variant 2 of the base plate. This sleeve along with a cone point set screw provides additional rigidity, repeat-ability, and longevity to the Miniscope mounting mechanism.
 
