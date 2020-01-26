@@ -41,7 +41,9 @@ The V4 Miniscope platform consists of 1) the head-mounted V4 Miniscope, 2) Minis
 
 The V4 Miniscope works with all previously released Miniscope DAQ Boxes and PCBs. All you need to do is make sure the DAQ Box's firmware is up-to-date with the newest [Miniscope DAQ Firmware](https://github.com/Aharoni-Lab/Miniscope-DAQ-Cypress-firmware).
 
-* Information on the Miniscope DAQ Box can be found at the [[Miniscope DAQ Hardware]] page on this Wiki as well as on Miniscope.org [here](http://miniscope.org/index.php/Data_Acquisition_Box). ** Just make sure to use the newer [V4 Miniscope Firmware](https://github.com/Aharoni-Lab/Miniscope-DAQ-Cypress-firmware).
+* Information on the Miniscope DAQ Box can be found at the [[Miniscope DAQ Hardware]] page on this Wiki as well as on Miniscope.org [here](http://miniscope.org/index.php/Data_Acquisition_Box). **Just make sure to use the newer [V4 Miniscope Firmware](https://github.com/Aharoni-Lab/Miniscope-DAQ-Cypress-firmware).**
+
+### Additional Information
 
 Additional information on previous Miniscope systems, surgical proceedures, workshop material, and more can be found at [Miniscope.org](miniscope.org).
 
