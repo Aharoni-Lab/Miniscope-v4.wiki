@@ -33,6 +33,20 @@ We have be working with the Open Ephys Production Site (OEPS) to put together a 
 
 We would highly recommend this option as the Assembly Kit has the backing of OEPS, you will be supporting open-source distribution, you only need to go to one vendor for everything needed, and the components in the kit have been vetted by the Miniscope Team.
 
+**If you want to procure V4 Miniscope components individually, see below:**
 
+### Individual Components: Rigid-Flex PCB
+
+### Individual Components: Miniscope Body Parts
+
+### Individual Components: Glass Lenses
+
+### Individual Components: Electrowetting Lens
+
+### Individual Components: Optical Filters
+
+### Individual Components: Coaxial Cable and Connectors
+
+### Individual Components: Screws and Glue/Epoxy
 
 ## Helpful Tools
