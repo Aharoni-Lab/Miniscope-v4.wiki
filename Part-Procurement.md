@@ -79,7 +79,27 @@ Quantity | Vendor | Part Number | Description
 
 ### Individual Components: Electrowetting Lens
 
+To adjust the focus on the Miniscope from software, the V4 Miniscope uses an electrowetting lens from Corning/Varioptics. For largish quantities (20+) you can contact Varioptics directly and request part number "A-25H0".
+
+For smaller quantities, the electrowetting lens can be purchased directly from Edmund Optics:
+
+Quantity | Vendor | Part Number | Description
+--- | --- | --- | ---
+1 | Edmund Optics | [34-282](https://www.edmundoptics.com/p/25mm-ca-a-25h0-corning-varioptic-variable-focus-liquid-lens/3668/) | 2.5mm CA, A-25H0 Corning Varioptic Variable Focus Liquid Lens
+
+If you purchase the electrowetting lens from Edmund Optics, you will need to remove the metal housing and Flex Printed Circuit it comes with. This can easily be done with common tools available in most neuroscience labs.
+
 ### Individual Components: Optical Filters
+
+You will need to get 3 optical filters for the V4 Miniscope. These are standard GCaMP/GFP filters but they need to be diced to a small, custom size. We recommend getting these lenses from Chroma as they are very familiar with the Miniscope project and often keep these custom diced filters in stock. You can also ask Chroma to dice most of the filters they sell if you want to image other wavelengths.
+
+Quantity | Vendor | Part Number | Description
+--- | --- | --- | ---
+1 | Chroma | ET470/40x | 4mm x 4mm x 1mm excitation filter. Make sure to say this size (or say it is for the V4 Miniscope) in the request
+1 | Chroma | ET525/50m | 4mm x 4mm x 1mm emission filter. Make sure to say this size (or say it is for the V4 Miniscope) in the request
+1 | Chroma | T495lpxr | 6mm x 4mm x 1mm dichroic filter. Make sure to say this size (or say it is for the V4 Miniscope) in the request
+
+Contact Dick Steward (dstewart@chroma.com) to get a quote from Chroma.
 
 ### Individual Components: Coaxial Cable and Connectors
 
