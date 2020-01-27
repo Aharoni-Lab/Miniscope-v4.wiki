@@ -210,7 +210,7 @@ Quantity | Vendor | Part Number | Description
 3 | McMaster Carr or similar | [96817a704](https://www.mcmaster.com/96817a704) | Thread-Forming Screws for Thin Plastic 18-8 Stainless Steel, M1 Size, 3 mm Long
 1 | McMaster Carr or similar | [92311A051](https://www.mcmaster.com/92311a051) | 00-80 Set Screw (For Base Plate Variant 1)
 
-1 | | | 00-80 cone point set screw (For Base Plate Variant 2 with Objective Module Sleeve)
+1 | TBD | TBD | 00-80 cone point set screw (For Base Plate Variant 2 with Objective Module Sleeve)
 
 ### Glue/Epoxy
 
