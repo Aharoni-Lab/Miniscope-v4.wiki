@@ -1,1 +1,13 @@
-Lens
+The V4 Miniscope's working distance (distance between the bottom of the Miniscope and focal plane) and Field-of-View (FOV) can be adjusted based on the combination of lenses used when assembling the Miniscope. Below lists suggested lens combinations with their resulting optical properties. 
+
+**Refer to the below picture when this guide refers to lens "1", lens "2", and lens "3". Lenses "1" and "2" comprise the Objective while lens "3" acts as the achromatic tube lens.**
+
+<p align="center">
+  <img width="600" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Lens_Cross_Section.PNG">
+</p>
+
+## Lens Configuration 1
+
+## Lens Configuration 2
+
+## Lens Configuration 3
