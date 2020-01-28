@@ -30,3 +30,25 @@ When running your Miniscope system on a new computer it is important to check th
 1. Connect a scope to the DAQ Box and then the DAQ Box to the computer.
 2. Open up the DAQ software and connect to the Miniscope.
 3. Click 'record' and observe the "Filled Buffer" display at the top right of the video steam window. This text displays how full the circular frame buffer gets before being able to write data to the hard drive. Ideally this number should stay at or near '0' which minor fluctuations into single digits. If you notice this text turning red and getting close to the max buffer size, you can begin to lose frames during recording.
+
+## Imaging your Surroundings
+An assembled Miniscope can image many house hold items (objects that fluoresce) by placing them Miniscope within about 1mm of the object and turning on the excitation LED. Some examples include white paper, clothing, and hair. You can also image objects that emit green light, such as a computer monitor.
+
+Play around with adjusting the focus using the EWL slider in the Miniscope DAQ Software. You should clearly see portions of the object you are imaging go in and out of focus. If you do not see this you may need to reposition the EWL flex cable connection.
+
+## Checking for Light Leakage
+
+When assembled correctly, no excitation light from the LED should leak onto the CMOS imaging sensor in your scope. The following steps will walk you through testing a scope for such light leakage. If you do find that your scope leaks light, the most common sources of the leak are the excitation or emission filter being scratched, placed in the wrong orientation, or significantly misaligned.
+
+1. Connect a scope to the DAQ Box and then the DAQ Box to the computer.
+2. Open up the DAQ software and connect to the Miniscope.
+3. Place the opening in the base of the scope against a black surface that won't fluoresce. You may be surprised at what materials weakly fluoresce green when blasted with blue excitation light. Black electrical tape is a good choice here.
+4. Turn the gain of the scope to its maximum value.
+5. Slowly turn up the excitation LED power from 0 to max power.
+6. As you increase the LED power watch the video stream for large increases in pixel brightness across large regions of your image. A small overall increase in pixel value of ~20 (the pixel values range from 0 to 255) is expected. You may also notice at max gain that some pixels become noisy. This is also normal but care should be taken in experiments to minimize this noise by limiting the gain or by correct these noisy pixels during offline processing of your data.
+
+## Imaging GFP/GCaMP and Resolution Calibration Slides
+
+It can be helpful to image some other samples before moving to freely behaving animals. Some good choices here would be 
+1. Brain slices expressing green fluorescence
+2. A resolution test slide with a piece of green fluorescing tape under it.
