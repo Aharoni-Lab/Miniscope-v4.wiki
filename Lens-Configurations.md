@@ -25,4 +25,30 @@ Lens Number | Vendor | Part Number | Description
 
 ## Lens Configuration 2
 
+**Optical properties:**
+
+* **Field-of-View:**
+* **Working Distance:** 
+
+TODO: Add image of resolution test slide
+
+Lens Number | Vendor | Part Number | Description
+--- | --- | --- | ---
+1 | Edmund Optics | [45-090](https://www.edmundoptics.com/p/3mm-dia-x-9mm-fl-mgfsub2sub-coated-achromatic-doublet-lens/5581/) | 3mm diameter, 9mm FL achromat used in the objective module
+2 | Edmund Optics | [45-089](https://www.edmundoptics.com/p/3mm-dia-x-6mm-fl-mgfsub2sub-coated-achromatic-doublet-lens/5580/) | 3mm diameter, 6mm FL achromat used in the objective module
+3 | Edmund Optics | [63-691](https://www.edmundoptics.com/p/4mm-dia-x-10mm-fl-mgfsub2sub-coated-achromatic-doublet-lens/18408/)| 4mm diameter, 10mm FL achromat used in the emission module
+
 ## Lens Configuration 3
+
+**Optical properties:**
+
+* **Field-of-View:**
+* **Working Distance:** 
+
+TODO: Add image of resolution test slide
+
+Lens Number | Vendor | Part Number | Description
+--- | --- | --- | ---
+1 | Edmund Optics | [45-090](https://www.edmundoptics.com/p/3mm-dia-x-9mm-fl-mgfsub2sub-coated-achromatic-doublet-lens/5581/) | 3mm diameter, 9mm FL achromat used in the objective module
+2 | Edmund Optics | [45-090](https://www.edmundoptics.com/p/3mm-dia-x-9mm-fl-mgfsub2sub-coated-achromatic-doublet-lens/5581/) | 3mm diameter, 9mm FL achromat used in the objective module
+3 | Edmund Optics | [63-691](https://www.edmundoptics.com/p/4mm-dia-x-10mm-fl-mgfsub2sub-coated-achromatic-doublet-lens/18408/)| 4mm diameter, 10mm FL achromat used in the emission module
