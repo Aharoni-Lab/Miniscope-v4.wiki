@@ -25,6 +25,8 @@ Lens Number | Vendor | Part Number | Description
 
 ## Lens Configuration 2
 
+This lens configuration extends the working distance slightly which can make imaging through a cranial window a bit easier. It also results in a slightly larger FOV when compared to Lens Configuration 1 with the trade off of a slight reduction in spatial resolution and effective NA (light collection).
+
 **Optical properties:**
 
 * **Field-of-View:**
@@ -39,6 +41,8 @@ Lens Number | Vendor | Part Number | Description
 3 | Edmund Optics | [63-691](https://www.edmundoptics.com/p/4mm-dia-x-10mm-fl-mgfsub2sub-coated-achromatic-doublet-lens/18408/)| 4mm diameter, 10mm FL achromat used in the emission module
 
 ## Lens Configuration 3
+
+This lens configuration significantly extends the working distance as well as the FOV. The resulting system is at the edge of having single cell resolution and collects noticeably less light than Lens Configuration 1. 
 
 **Optical properties:**
 
