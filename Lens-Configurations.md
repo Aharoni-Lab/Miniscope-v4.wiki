@@ -8,6 +8,9 @@ The V4 Miniscope's working distance (distance between the bottom of the Miniscop
 
 ## Lens Configuration 1
 
+This is what we consider the standard V4 Minsicope lens configuration.
+
+
 ## Lens Configuration 2
 
 ## Lens Configuration 3
