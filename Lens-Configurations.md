@@ -8,13 +8,20 @@ The V4 Miniscope's working distance (distance between the bottom of the Miniscop
 
 ## Lens Configuration 1
 
-This is what we consider the standard V4 Minsicope lens configuration.
+This is what we consider the standard V4 Minsicope lens configuration. It gives a good balance or resolution, FOV, and working distance and will work for deep imaging through rely GRIN lenses as well as cortical imaging through thin cranial windows.
+
+**Optical properties:**
+
+* **Field-of-View:**
+* **Working Distance:** 
+
+TODO: Add image of resolution test slide
 
 Lens Number | Vendor | Part Number | Description
 --- | --- | --- | ---
 1 | Edmund Optics | [45-089](https://www.edmundoptics.com/p/3mm-dia-x-6mm-fl-mgfsub2sub-coated-achromatic-doublet-lens/5580/) | 3mm diameter, 6mm FL achromat used in the objective module
-1 | Edmund Optics | [45-089](https://www.edmundoptics.com/p/3mm-dia-x-6mm-fl-mgfsub2sub-coated-achromatic-doublet-lens/5580/) | 3mm diameter, 6mm FL achromat used in the objective module
-1 | Edmund Optics | [63-691](https://www.edmundoptics.com/p/4mm-dia-x-10mm-fl-mgfsub2sub-coated-achromatic-doublet-lens/18408/)| 4mm diameter, 10mm FL achromat used in the emission module
+2 | Edmund Optics | [45-089](https://www.edmundoptics.com/p/3mm-dia-x-6mm-fl-mgfsub2sub-coated-achromatic-doublet-lens/5580/) | 3mm diameter, 6mm FL achromat used in the objective module
+3 | Edmund Optics | [63-691](https://www.edmundoptics.com/p/4mm-dia-x-10mm-fl-mgfsub2sub-coated-achromatic-doublet-lens/18408/)| 4mm diameter, 10mm FL achromat used in the emission module
 
 ## Lens Configuration 2
 
