@@ -3,7 +3,7 @@ The V4 Miniscope's working distance (distance between the bottom of the Miniscop
 **Refer to the below picture when this guide refers to lens "1", lens "2", and lens "3". Lenses "1" and "2" comprise the Objective while lens "3" acts as the achromatic tube lens.**
 
 <p align="center">
-  <img width="600" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Lens_Cross_Section.PNG">
+  <img width="400" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Lens_Cross_Section.PNG">
 </p>
 
 ## Lens Configuration 1
