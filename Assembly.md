@@ -83,6 +83,6 @@ We are just about there! All that is left is to bend down the remaining floating
 TODO: Add pictures for all these steps.
 
 
-**After assembly, consider following the [[Initial Testing of Assembled Miniscope]] tutorial to test the system before in vivo recording.
+**After assembly, consider following the [[Initial Testing of Assembled Minsicope]] tutorial to test the system before in vivo recording.
 
 
