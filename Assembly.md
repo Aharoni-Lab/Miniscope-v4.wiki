@@ -12,6 +12,14 @@ TODO: Add assembly video tutorial
 
 ## Assembly Steps
 
+The steps below will walk you through the entire process of assembling a V4 Miniscope. 
+
+<br clear=all>
+<img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Assembly/Objective_Module.gif">
+
+<br clear=all>
+
+
 ### Step 0: Make sure the following is done before assembly
 
 * Make sure the on-board microcontroller has been programmed with the more recent MCU firmware (located in this repository). If you get a pre-assembled and tested Rigid-Flex PCB the MCU should already be programmed and ready to go.
