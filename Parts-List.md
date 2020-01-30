@@ -1,6 +1,10 @@
 The V4 Miniscope consists of a Rigid-Flex PCB, filter set, achromatic lens set, half-ball lens, electrowetting lens, and machined or printed body. Below outlines the details of each of these components. For details on options of how to purchase/produce these components, go to the [[Part Procurement]] page of this wiki.
 
-TODO: Show exploded image of Miniscope.
+<p align="center">
+  <img width="600" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Componets/Miniscope_v4_exploded.png">
+</p>
+
+<br clear=all>
 
 ## Machined or Printer Parts
 The design files for the Miniscope housing and base plate can be found in the "Miniscope-v4-Body-Parts" folder of this repository. The files are saved as both Fusion 360 design files and as STL files. We generally suggest you have the 3 body parts of the Miniscope machined out of Delrin (see [[Part Procurement]] for more details) but we have also had a lot of success 3D printing them using the Formlabs Form3 printer and their black resin. We suggest the base plate be machined out of Aluminum but this can also be made out of plastic or 3D printed on a Form3 printer but will be slightly less supportive. These components have been designed to be modular, allowing researchers to swap them in and out depending on the features needed. Below is a description of these parts:
