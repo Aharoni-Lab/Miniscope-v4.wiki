@@ -1,5 +1,8 @@
 
 # Welcome to the Miniscope-v4 wiki!
+
+**[[Miniscope V4 Wiki](https://github.com/Aharoni-Lab/Miniscope-v4/wiki)] [[Miniscope DAQ Software Wiki](https://github.com/Aharoni-Lab/Miniscope-DAQ-QT-Software/wiki)] [[Miniscope DAQ Firmware Wiki](https://github.com/Aharoni-Lab/Miniscope-DAQ-Cypress-firmware/wiki)]**
+
 <img align="right" width="480" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Miniscope_rotate.gif">
 
 The goal of this Wiki, and the Miniscope project in general, is to help advance and disseminate miniature microscopy technology to the neuroscience community. While the Miniscope platform described here is not an off-the-shelf commercial solution, we have focused on making it as easy as possible for any neuroscience lab to build, use, and modify, requiring no soldering and only simple hands-on assembly. The Miniscope project, Miniscope repositories, and Miniscope.org are on going projects and will be routinely updated over the coming months and years.
