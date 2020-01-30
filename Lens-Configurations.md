@@ -12,11 +12,11 @@ This is what we consider the standard V4 Minsicope lens configuration. It gives 
 
 **Optical properties:**
 
-* **Field-of-View:**
-* **Working Distance:** 
+* **Field-of-View:** 1mm x 1mm diameter
+* **Working Distance:** 675um +/-250um
 
 <p align="center">
-  <img width="400" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Lens%20Configurations/Configuration1/Miniscope%201_2020_01_29_16_00_45.png">
+  <img width="400" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Lens%20Configurations/Lens_Config_1_USAF_Slide.png">
 </p>
 
 
@@ -32,10 +32,12 @@ This lens configuration extends the working distance slightly which can make ima
 
 **Optical properties:**
 
-* **Field-of-View:**
-* **Working Distance:** 
+* **Field-of-View:** 1.1mm x 1.2mm diameter
+* **Working Distance:** 975um +/-340um
 
-TODO: Add image of resolution test slide
+<p align="center">
+  <img width="400" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Lens%20Configurations/Lens_Config_2_USAF_Slide.png">
+</p>
 
 Lens Number | Vendor | Part Number | Description
 --- | --- | --- | ---
@@ -49,10 +51,12 @@ This lens configuration significantly extends the working distance as well as th
 
 **Optical properties:**
 
-* **Field-of-View:**
-* **Working Distance:** 
+* **Field-of-View:** 1.3mm x 1.4mm diameter
+* **Working Distance:** 2010um +/-400um
 
-TODO: Add image of resolution test slide
+<p align="center">
+  <img width="400" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Lens%20Configurations/Lens_Config_3_USAF_Slide.png">
+</p>
 
 Lens Number | Vendor | Part Number | Description
 --- | --- | --- | ---
