@@ -1,3 +1,4 @@
+
 We have worked hard to make Miniscope assembly as easy and error-proof as possible. If you use a connectorized coaxial cable with a Hirose U.FL connector, no soldering at all is needed. Assembly consists of 1) visual inspection of all parts (especially the Miniscope housing), 2) press fitting lenses into the housing, 3) sliding optical filters into slots, 4) screwing housing parts together, 5) attaching the rigid-flex PCB, and 6) testing the system. Below is a detailed guide of this process along with a video tutorial.
 
 TODO: Add assembly video tutorial
@@ -14,8 +15,12 @@ TODO: Add assembly video tutorial
 
 The steps below will walk you through the entire process of assembling a V4 Miniscope. 
 
-<br clear=all>
-<img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Assembly/Objective_Module.gif">
+<img align="left" width="300" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Assembly/Objective_Module.gif">
+
+
+<img align="center" width="300" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Assembly/Excitation_Module.gif">
+
+<img align="right" width="300" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Assembly/Emission_Module.gif">
 
 <br clear=all>
 
