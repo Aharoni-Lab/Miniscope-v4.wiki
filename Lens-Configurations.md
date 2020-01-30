@@ -15,7 +15,10 @@ This is what we consider the standard V4 Minsicope lens configuration. It gives 
 * **Field-of-View:**
 * **Working Distance:** 
 
-TODO: Add image of resolution test slide
+<p align="center">
+  <img width="400" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Lens%20Configurations/Configuration1/Miniscope%201_2020_01_29_16_00_45.png">
+</p>
+
 
 Lens Number | Vendor | Part Number | Description
 --- | --- | --- | ---
