@@ -17,6 +17,12 @@ Below lists some of the features/capabilities of the V4 Miniscope. We will be ad
   <img width="460" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/features/MiniscopeFOV_Comp_Cropped.png">
 </p>
 
+### Absolute Head Orientation Sensor
+
+<p align="center">
+  <img width="460" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Miniscope_v4_ewl_example.gif">
+</p>
+
 ### Acrhomatic optics
 
 ### Small footprint
@@ -33,13 +39,5 @@ Below lists some of the features/capabilities of the V4 Miniscope. We will be ad
 [[Lens Configurations]]
 
 ### Commutator compatible
-
-### Absolute Head Orientation Sensor
-
-<p align="center">
-  <img width="460" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Miniscope_v4_ewl_example.gif">
-</p>
-
-
 
 ### Compatible with standard relay GRIN lenses for deep brain imaging
