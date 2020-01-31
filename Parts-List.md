@@ -162,15 +162,16 @@ Just like previous Miniscopes, the V4 Miniscope uses a 50Ohm coaxial cable for p
 
 Our go-to coax cable for freely behaving experiments (with a good trade off between weight, size, flexibility, and robustness) is:
 
-Vendor: Cooner Wire (can be purchased at other places too)
-Part Number: CW8251
-Description: Coax cable. 36AWG 26/50SPC TRANSCUCENT PFA TO .016" NOM. O.D. 44AWG SPC SHIELD WITH .010" WHITE SILICONE RUBBER JACKET TO .045" NOM O.D.
+* Vendor: Cooner Wire (can be purchased at other places too)
+* Part Number: CW8251
+* Description: Coax cable. 36AWG 26/50SPC TRANSCUCENT PFA TO .016" NOM. O.D. 44AWG SPC SHIELD WITH .010" WHITE SILICONE RUBBER JACKET TO .045" NOM O.D.
 
 For thinner cabling, mouser sells a 0.3mm diameter Molex coax cable that works well:
-Vendor: Mouser (others)
-Mouser Part Number: 538-50MCX-37
-Part Number: 100065-0023 
-Description: Coaxial Cables 42AWG PFA, 50 OHM MICRO COAX, PER FT
+
+* Vendor: Mouser (others)
+* Mouser Part Number: 538-50MCX-37
+* Part Number: 100065-0023 
+* Description: Coaxial Cables 42AWG PFA, 50 OHM MICRO COAX, PER FT
 
 <br clear=all>
 
@@ -180,10 +181,10 @@ Description: Coaxial Cables 42AWG PFA, 50 OHM MICRO COAX, PER FT
 
 The Rigid-Flex PCB has been designed to accept both a directly solder coax cable as well as a Hirose U.FL miniature coax connector. Since Rigid-Flex PCBs often need to be baked at 120 degrees C for a few hours before doing any soldering on them, we highly recommend using a connectorized coax cable instead of directly soldering one to the PCB. The advantage is a connectorized cable can be swapped out quickly if damaged. It is important to use the **Hirose** version of a U.FL connector as other manufacturers' connectors seem to not fit as snugly.
 
-Manufacturer: Hirose
-Vendor: Digikey, Mouser
-Part Number: U.FL-PR-SMT2.5-1(10)
-Description: RF Connectors / Coaxial Connectors U.FL SMT PLUG F CONTACT 50OHM
+* Manufacturer: Hirose
+* Vendor: Digikey, Mouser
+* Part Number: U.FL-PR-SMT2.5-1(10)
+* Description: RF Connectors / Coaxial Connectors U.FL SMT PLUG F CONTACT 50OHM
 
 Hirose sells other U.FL connectors that will also work, some that come already connected to a coax cable (flexibility of cable may not be great though).
 
@@ -218,6 +219,7 @@ Quantity | Vendor | Part Number | Description
 ### Glue/Epoxy
 
 We glue/epoxy the Rigid-Flex PCB onto the Miniscope. While modifications can be made to mount the Rigid-Flex PCB with screws and/or brackets, glue/epoxy has worked well for us it can completely seal the image sensor area and can also be removed if replacing or repairing parts is needed. Generally try to avoid using Cyanoacrolate glues (super glues) as they can cause plastics to become brittle and out-gas a hazy coating over optical surfaces. That being said, Loctite 444 has worked well as long as it is allowed to cure in an open space for a few days. We suggest using the follow (slightly ordered by our preference):
+
 * UV curable optical glue (Norland 68)
 * PCB potting epoxy
 * 2 part general purpose epoxies
@@ -225,6 +227,9 @@ We glue/epoxy the Rigid-Flex PCB onto the Miniscope. While modifications can be 
 
 ## Additional Tools
 
-Torx
-UV curing gun?
+T2 Torx Screw Driver for M1 thread-forming screws:
+
+* Vender: McMaster
+* Part Number: 52995A24
+
 Filter paper or Kim Wipes
