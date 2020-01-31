@@ -42,7 +42,7 @@ The V4 Miniscope platform consists of 1) the head-mounted V4 Miniscope, 2) Minis
 * Visit the [[Parts List]] page to understand what the V4 is built from.
 * Visit the [[Part Procurement]] page for some suggested ways of procuring the necessary parts to build a V4 Miniscope. Much of the Miniscope is constructed from off the shelf parts and optics but there are some custom components, namely the Miniscope body parts and the Miniscope Rigid-Flex PCB. This repository provides everything you need to fabricate these custom components yourself but we are also working with open-source distribution companies to try and make these custom components available from multiple sources at affordable pricing.
 * Visit the [[Assembly]] guide to understand how to assemble a V4 Miniscope.
-* Visit the [[Testing and Debugging]] to read how to validate your system before imaging in animals.
+* Visit the [[Initial Testing of Assembled Minsicope]] to read how to validate your system before imaging in animals.
 * For additional questions and help, visit the [[Getting Help]] page.
 
 ### 2) Getting familiar with the Miniscope DAQ Software
@@ -59,7 +59,7 @@ The V4 Miniscope works with all previously released Miniscope DAQ Boxes and PCBs
 
 ### Additional Information
 
-Additional information on previous Miniscope systems, surgical proceedures, workshop material, and more can be found at [Miniscope.org](miniscope.org).
+Additional information on previous Miniscope systems, surgical procedures, workshop material, and more can be found at [Miniscope.org](miniscope.org).
 
 **THANKS!**
 
