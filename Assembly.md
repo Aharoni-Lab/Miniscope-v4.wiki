@@ -43,7 +43,7 @@ Inspect the Miniscope body parts and clean out any pieces of plastic/resin.
 
 ### Step 2: Press-fit of the 4mm diameter achromatic tube lens into the Emission Module.
 
-<img align="right" width="150" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Assembly/Steps/EmissionStep1.png">
+<img align="right" width="150" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Assembly/Steps/Step2.png">
 
 The less curved side of this lens should be facing up toward the opening for the imaging sensor. 
 
@@ -53,7 +53,7 @@ If this lens is flipped around you will still be able to image but you will have
 
 ### Step 3: Placement of the 6mm x 4mm x 1mm dichroic into the diagonal slot in the Emission Module.
 
-<img align="right" width="150" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Assembly/Steps/EmissionStep2.png">
+<img align="right" width="150" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Assembly/Steps/Step3.png">
 
 Make sure the coated side of the dichroic is facing towards the incoming light. This means it should be facing down toward the Objective Module.
 
@@ -61,7 +61,7 @@ Make sure the coated side of the dichroic is facing towards the incoming light. 
 
 ### Step 4: Placement of the 4mm x 4mm x 1mm excitation filter into the pocket in the Excitation Module. 
 
-<img align="right" width="150" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Assembly/Steps/ExcitationStep1.png">
+<img align="right" width="150" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Assembly/Steps/Step4.png">
 
 The coated side of this filter should be facing the hole for the LED. It is important to not scratch or chip this filter... a bit of dirt isn't an issue though.
 
@@ -69,7 +69,7 @@ The coated side of this filter should be facing the hole for the LED. It is impo
 
 ### Step 5: Placement of the 3mm diameter half-ball lens into the half dome pocket on the side of the Emission Module. 
 
-<img align="right" width="150" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Assembly/Steps/EmissionStep4.png">
+<img align="right" width="150" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Assembly/Steps/Step5.png">
 
 This lens has the tendency to fall out during 'Step 6' so be careful. If when imaging after assembly you see a very bright small square in your image instead of uniform illumination, the half-ball lens is likely missing.
 
@@ -77,9 +77,15 @@ This lens has the tendency to fall out during 'Step 6' so be careful. If when im
 
 ### Step 6: Attach the Excitation Module to the Emission Module using M1 self-threading screws.
 
+<img align="right" width="150" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Assembly/Steps/Step6a.png">
+
+<img align="right" width="150" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Assembly/Steps/Step6b.png">
+
+<br clear=all>
+
 ### Step 7: Press-fit two 3mm diameter achromatic lenses into the Objective Module.
 
-<img align="right" width="150" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Assembly/Steps/ObjectiveStep1&2.png">
+<img align="right" width="150" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Assembly/Steps/Step7.png">
 
 The less curved side of these lenses should both face down towards where the brain will end up being. We usually set each lens on filter paper on a table and then press the Objective Module onto the lens. Do this twice and you will have both lenses pressed into the Objective Module with the bottom lens flush with the bottom of the Objective. 
 
@@ -89,11 +95,15 @@ By mix and matching the focal lengths of these lenses, you are able to choose a 
 
 ### Step 8: Screw the excitation LED portion of the Rigid-Flex PCB onto the Excitation Module using two M1 screws.
 
+<img align="right" width="150" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Assembly/Steps/Step8.png">
+
 This will act as a rigid mount for the Rigid-Flex PCB, making the remaining steps a bit easier.
+
+<br clear=all>
 
 ### Step 9: Place the 4mm x 4mm x 1mm emission filter into the pocket at the top of the Emission Module.
 
-<img align="right" width="150" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Assembly/Steps/EmissionStep3.png">
+<img align="right" width="150" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Assembly/Steps/Step9.png">
 
 The coated surface should be facing away from where the image sensor will go. In other words, it should face down towards the rest of the optics you have mounted in the Miniscope. It is important to keep both surfaces of this filter clean as any dust or debris will should up reasonably clearly when imaging. 
 
@@ -115,7 +125,7 @@ Our glue of choice for this step is Norland 68 as it bonds well to plastic and P
 
 ### Step 11: Mount the electrowetting lens between the Object and Emission Modules. 
 
-<img align="right" width="150" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Assembly/Steps/ObjectiveStep3.png">
+<img align="right" width="150" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Assembly/Steps/Step11.png">
 
 **This is the most difficult step so take your time**. It is helpful to slightly screw in the 3 M1 screws into the Objective Module before beginning this step.
 
@@ -126,6 +136,10 @@ Our glue of choice for this step is Norland 68 as it bonds well to plastic and P
 **Step 11b: Place the electrowetting lens on top of the flex cable in the top pocket of the Objection Module.**
 
 **Step 11c: Sandwich the electrowetting lens in between the 2 circles of the Rigid-Flex PCB and screw the Objective Module onto the Emission Module.**
+
+<img align="right" width="150" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Assembly/Steps/Step11a.png">
+
+<br clear=all>
 
 ### Step: 12: Glue/Epoxy the MCU/BNO and Serializer/Power postions of the Rigid-Flex PCB to the Miniscope housing
 
