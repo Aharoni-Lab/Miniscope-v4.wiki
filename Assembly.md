@@ -79,6 +79,8 @@ This lens has the tendency to fall out during 'Step 6' so be careful. If when im
 
 <img align="right" width="150" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Assembly/Steps/Step6a.png">
 
+<br clear=all>
+
 <img align="right" width="150" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Assembly/Steps/Step6b.png">
 
 <br clear=all>
@@ -137,7 +139,7 @@ Our glue of choice for this step is Norland 68 as it bonds well to plastic and P
 
 **Step 11c: Sandwich the electrowetting lens in between the 2 circles of the Rigid-Flex PCB and screw the Objective Module onto the Emission Module.**
 
-<img align="right" width="150" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Assembly/Steps/Step11a.png">
+<img align="right" width="150" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Assembly/Steps/Step11c.png">
 
 <br clear=all>
 
