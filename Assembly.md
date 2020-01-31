@@ -23,12 +23,12 @@ TODO: Add assembly video tutorial
 
 The steps below will walk you through the entire process of assembling a V4 Miniscope. 
 
-<img align="left" width="300" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Assembly/Objective_Module.gif">
+<img align="left" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Assembly/Objective_Module.gif">
 
 
-<img align="center" width="300" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Assembly/Excitation_Module.gif">
+<img align="center" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Assembly/Excitation_Module.gif">
 
-<img align="right" width="300" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Assembly/Emission_Module.gif">
+<img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Assembly/Emission_Module.gif">
 
 <br clear=all>
 
