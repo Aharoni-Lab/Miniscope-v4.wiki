@@ -81,7 +81,7 @@ The majority of the documentation for the V4 Minsicope is centered around imagin
 <img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Componets/Filter_4mmx4mm_Excitation.PNG">
 
 The excitation filter is a 4mm x 4mm x 1mm band-pass optical filter used to narrow the spectrum of the excitation LED. For exciting GCaMP's we suggest using:
-* Vender: Chroma
+* Vendor: Chroma
 * Part Number: ET470/40x
 * Note: Diced to 4mm x 4mm in size
 
@@ -92,7 +92,7 @@ The excitation filter is a 4mm x 4mm x 1mm band-pass optical filter used to narr
 <img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Componets/Filter_4mmx4mm_Emission.PNG">
 
 The emission filter is a 4mm x 4mm x 1mm long-pass or band-pass optical filter used to block out any remaining excitation light from the imaging sensor. For imaging GCaMP's fluorescence we suggest using:
-* Vender: Chroma
+* Vendor: Chroma
 * Part Number: ET525/50m
 * Note: Diced to 4mm x 4mm in size
 
@@ -103,7 +103,7 @@ The emission filter is a 4mm x 4mm x 1mm long-pass or band-pass optical filter u
 <img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Componets/Filter_4mmx6mm_Dichroic.PNG">
 
 The dichroic is a 6mm x 4mm x 1mm  filter used to reflect short, excitation wavelengths and pass longer, emission wavelengths. For imaging GCaMP's fluorescence we suggest using:
-* Vender: Chroma
+* Vendor: Chroma
 * Part Number: T495lpxr
 * Note: Diced to 6mm x 4mm in size
 
@@ -132,7 +132,7 @@ Quantity | Vendor | Part Number | Description
 
 <img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Componets/EWL_A25H.PNG">
 
-The electrowetting lens (EWL) provides electronic focal length adjustment controllable through the Miniscope DAQ Software. The range of focal length adjustment depends on the other optics used in the optical path. When using the standard V4 optical configuration, this EWL provides +/-200um of adjustment. The EWL can be purchased from multiple venders.
+The electrowetting lens (EWL) provides electronic focal length adjustment controllable through the Miniscope DAQ Software. The range of focal length adjustment depends on the other optics used in the optical path. When using the standard V4 optical configuration, this EWL provides +/-200um of adjustment. The EWL can be purchased from multiple vendors.
 
 * Manufacturer: Corning (Varioptics)
 * Part Number: A-25H0
@@ -229,7 +229,7 @@ We glue/epoxy the Rigid-Flex PCB onto the Miniscope. While modifications can be 
 
 T2 Torx Screw Driver for M1 thread-forming screws:
 
-* Vender: McMaster
+* Vendor: McMaster
 * Part Number: 52995A24
 
 Filter paper or Kim Wipes
