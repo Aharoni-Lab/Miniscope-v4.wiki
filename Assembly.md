@@ -115,7 +115,11 @@ Our glue of choice for this step is Norland 68 as it bonds well to plastic and P
 
 ### Step 11: Mount the electrowetting lens between the Object and Emission Modules. 
 
-**This is the most difficult step so take your time**.
+<img align="right" width="150" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Assembly/Steps/ObjectiveStep3">
+
+**This is the most difficult step so take your time**. It is helpful to slightly screw in the 3 M1 screws into the Objective Module before beginning this step.
+
+<br clear=all>
 
 **Step 11a: Place the electrowetting lens flex cable portion of the Rigid-Flex PCB in the top cutout of the Objection Module.**
 
