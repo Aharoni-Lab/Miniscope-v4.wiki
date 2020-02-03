@@ -63,7 +63,7 @@ Quantity | Part Name (You need one of the two variants below) | Material
 
 Fusion and .STL files are included in this repository. It you get these machined yourself, you need to make sure the fit of the 3mm and 4mm lenses are a press-fit. You also need to make sure the base plate fit is a slip-fit.
 
-We recommend getting these parts machined by Shylo Stiteler (shylostiteler@gmail.com) as he is very familiar with the Miniscope project, understand the fit and finish requirements, and produces exceptional parts.
+We recommend getting these parts machined by Shylo Stiteler (shylostiteler@gmail.com) as he is very familiar with the Miniscope project, understands the fit and finish requirements, and produces exceptional parts. He has setup a [Miniscope Parts](https://miniscopeparts.com/) web store where you can purchase individual machined parts.
 
 **3D Printing Options:** We recommend getting these parts machined out of Delrin and Aluminum but we have also had decent success 3D printing them on a Formlabs Form3 printer using their black resin. The main downside here is the parts are more brittle and less flexible than Delrin, slightly poorer at blocking lights, and less rigid than machined Aluminum.
 
