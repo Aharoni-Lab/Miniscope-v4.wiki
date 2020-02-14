@@ -6,3 +6,4 @@ We have a lot of projects currently in development using the V4 Miniscope as a b
 * Fully Wireless Miniscope
 * Large FOV Miniscope
 * Mini Macroscope
+* Miniscope with integrated Ephys
