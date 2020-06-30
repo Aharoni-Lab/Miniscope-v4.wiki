@@ -185,6 +185,7 @@ The Rigid-Flex PCB has been designed to accept both a directly solder coax cable
 * Vendor: Digikey, Mouser
 * Part Number: U.FL-PR-SMT2.5-1(10)
 * Description: RF Connectors / Coaxial Connectors U.FL SMT PLUG F CONTACT 50OHM
+* **Important Note**: These connectors are not designed to be repeatedly connected and disconnected. We suggest you keep connecting/disconnecting to a minimum and treat the connector/cable as part of the V4 Miniscope, only swapping it out if the cable gets damaged.
 
 Hirose sells other U.FL connectors that will also work, some that come already connected to a coax cable (flexibility of cable may not be great though).
 
@@ -220,6 +221,7 @@ Quantity | Vendor | Part Number | Description
 
 We glue/epoxy the Rigid-Flex PCB onto the Miniscope. While modifications can be made to mount the Rigid-Flex PCB with screws and/or brackets, glue/epoxy has worked well for us it can completely seal the image sensor area and can also be removed if replacing or repairing parts is needed. Generally try to avoid using Cyanoacrolate glues (super glues) as they can cause plastics to become brittle and out-gas a hazy coating over optical surfaces. That being said, Loctite 444 has worked well as long as it is allowed to cure in an open space for a few days. We suggest using the follow (slightly ordered by our preference):
 
+* Gorilla 2 Part Epoxy, 5 Minute Set (or similar)
 * UV curable optical glue (Norland 68)
 * PCB potting epoxy
 * 2 part general purpose epoxies
