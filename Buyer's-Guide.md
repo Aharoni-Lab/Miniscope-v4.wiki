@@ -14,7 +14,7 @@ This guide is broken up into 3 sections: Miniscope DAQs, Miniscope Assembly Kits
 
 You will need a Miniscope Data Acquisition (DAQ) Box to connect your Miniscope to your computer. **The V4 Miniscope will work seamlessly with all previous generations of Miniscope DAQs. So if your lab has already been using Miniscopes there is no need to purchase new DAQ's unless you need more of them.**
 
-<img align="right" width="150" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Componets/Objective_Module_Sleeve.PNG">
+<img align="right" width="150" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Buyers-Guide/OEPS_V4_DAQ.png">
 
 * [OEPS's Miniscope DAQ v3.3](https://open-ephys.org/miniscope-v4/daq): This Miniscope DAQ supports the previous generation Miniscope (V3.x), the current generation Minsicope (V4), and the open-source [NINscope](https://github.com/ninscope) developed by the Hoogland Lab. OEPS's DAQ includes a programmed and tested DAQ PCB along with a housing for it. **This is our preferred Miniscope DAQ if you need one.** 
 
