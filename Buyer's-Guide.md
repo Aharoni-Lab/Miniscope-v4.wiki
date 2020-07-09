@@ -14,6 +14,8 @@ This guide is broken up into 3 sections: Miniscope DAQs, Miniscope Assembly Kits
 
 You will need a Miniscope Data Acquisition (DAQ) Box to connect your Miniscope to your computer. **The V4 Miniscope will work seamlessly with all previous generations of Miniscope DAQs. So if your lab has already been using Miniscopes there is no need to purchase new DAQ's unless you need more of them.**
 
+<img align="right" width="150" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Componets/Objective_Module_Sleeve.PNG">
+
 * [OEPS's Miniscope DAQ v3.3](https://open-ephys.org/miniscope-v4/daq): This Miniscope DAQ supports the previous generation Miniscope (V3.x), the current generation Minsicope (V4), and the open-source [NINscope](https://github.com/ninscope) developed by the Hoogland Lab. OEPS's DAQ includes a programmed and tested DAQ PCB along with a housing for it. **This is our preferred Miniscope DAQ if you need one.** 
 
   OEPS has updated the Minsicope DAQ design (from version 3.2 to version 3.3) to include the following additional features:
@@ -24,6 +26,7 @@ You will need a Miniscope Data Acquisition (DAQ) Box to connect your Miniscope t
 
   OEPS also carries some [Miniscope DAQ Accessories](https://open-ephys.org/miniscope-v4/daq-accessories) but these are not required for the Miniscope system to be functional.
 
+<br clear=all>
 * [LabMaker's Miniscope V4 -DAQ PCB](https://www.labmaker.org/collections/neuroscience/products/miniscope-v4-daq-pcb): All of the Miniscope DAQ PCBs listed on the LabMaker site should be functionally equivalent but the "Miniscope V4 - DAQ PCB" comes pre-programmed to run the V4 Miniscope. This DAQ PCB is based off the Miniscope DAQ v3.2. If you want a housing for it you can 3D print one yourself or get one printed [here](https://www.shapeways.com/product/W36FP33SB/daq-box-fpd-linkv3-2).
 
 * LabMaker's Miniscope (V3/V4) Data Acquisition System: We do not suggest purchasing this option. You are basically paying an additional $600 for a box to go around LabMaker's Miniscope DAQ PCB.
