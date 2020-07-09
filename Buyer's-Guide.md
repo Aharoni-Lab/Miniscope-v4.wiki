@@ -8,6 +8,8 @@ In this repository we have included everything you need to source, fabricate, an
 
 This guide is broken up into 3 sections: Miniscope DAQs, Miniscope Assembly Kits and fully assembled Miniscopes, and other Miniscope Accessories. We will provide details and opinions on when is currently available to purchase through online stores.
 
+**Note:** The Miniscope team has worked closely with Open Ephys Production Site (OEPS) since 2019 to develop a road-map for what we think will be the future of open-source tool development, dissemination, and distribution. Below, we provide all purchasing options currently known to us but if you are interested in supporting the Miniscope project and, more broadly, continued open-source tool development/distribution we highly suggest you consider the OEPS purchasing options.
+
 ## Miniscope DAQs
 
 ## Miniscope Assembly Kits and Fully Assembled Miniscopes
