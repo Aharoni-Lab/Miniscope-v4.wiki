@@ -12,13 +12,26 @@ This guide is broken up into 3 sections: Miniscope DAQs, Miniscope Assembly Kits
 
 ## Miniscope DAQs
 
+You will need a Miniscope Data Acquisition (DAQ) Box to connect your Miniscope to your computer. 
+* OEPS's Miniscope DAQ v3.3:
+* LabMaker's Miniscope DAQ V3:
+* LabMaker's Miniscope DAQ V4:
+
 ## Miniscope Assembly Kits and Fully Assembled Miniscopes
+The V4 Miniscope can now be purchased as a fully assembled system or as an Assembly Kit. We do prefer the v4 Miniscope Assembly Kit option over fully assembled options as we feel the process of building a Miniscope yourself is extremely valuable. It helps you understand what goes into the Miniscope, gives your confidence that it won't break (and if it does you can fix it), and might even spur on some ideas for modifying your Miniscope to best fit your experiments.
 
 ### Miniscope Assembly Kits
+* OEPS's V4 Miniscope Assembly Kit:
 
 ### Fully Asembled Miniscopes
+* OEPS's Assembled V4 Miniscope:
+* LabMaker's Assembled V4 Miniscope:
 
 ## Miniscope Accessories
+### Baseplates
+
+### Coax cable
+
 
 
 
