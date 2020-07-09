@@ -6,5 +6,17 @@ In this repository we have included everything you need to source, fabricate, an
 
 # Miniscope Buyer's Guide
 
+This guide is broken up into 3 sections: Miniscope DAQs, Miniscope Assembly Kits and fully assembled Miniscopes, and other Miniscope Accessories. We will provide details and opinions on when is currently available to purchase through online stores.
+
+## Miniscope DAQs
+
+## Miniscope Assembly Kits and Fully Assembled Miniscopes
+
+### Miniscope Assembly Kits
+
+### Fully Asembled Miniscopes
+
+## Miniscope Accessories
+
 
 
