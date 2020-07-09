@@ -12,15 +12,19 @@ This guide is broken up into 3 sections: Miniscope DAQs, Miniscope Assembly Kits
 
 ## Miniscope DAQs
 
-You will need a Miniscope Data Acquisition (DAQ) Box to connect your Miniscope to your computer. 
-* [OEPS's Miniscope DAQ v3.3](https://open-ephys.org/miniscope-v4/daq): This Miniscope DAQ supports the previous generation Miniscope (V3.x), the current V4 Miniscope, and the open-source [NINscope](https://github.com/ninscope) developed by the Hoogland Lab. OEPS has updated the Minsicope DAQ design to include the following additional features:
+You will need a Miniscope Data Acquisition (DAQ) Box to connect your Miniscope to your computer. **The V4 Miniscope will work seamlessly with all previous generations of Miniscope DAQs. So if your lab has already been using Miniscopes there is no need to purchase new DAQ's unless you need more of them.**
+
+* [OEPS's Miniscope DAQ v3.3](https://open-ephys.org/miniscope-v4/daq): This Miniscope DAQ supports the previous generation Miniscope (V3.x), the current generation Minsicope (V4), and the open-source [NINscope](https://github.com/ninscope) developed by the Hoogland Lab. OEPS's DAQ includes a programmed and tested DAQ PCB along with a housing for it. **This is our preferred Miniscope DAQ if you need one.** 
+
+OEPS has updated the Minsicope DAQ design (from version 3.2 to version 3.3) to include the following additional features:
 ** Doubled, future-proof internal memory
 ** Access to one additional IO
 ** 5V tolerant digital inputs, which means that you can connect directly to an Arduino or a 5V TTL signal
 ** Layout re-design that makes it directly compatible with NINscope 
 
-* LabMaker's Miniscope DAQ V3:
-* LabMaker's Miniscope DAQ V4:
+* [LabMaker's Miniscope V4 -DAQ PCB](https://www.labmaker.org/collections/neuroscience/products/miniscope-v4-daq-pcb): All of the Miniscope DAQ PCBs listed on the LabMaker site should be functionally equivalent but the "Miniscope V4 - DAQ PCB" comes pre-programmed to run the V4 Miniscope. This DAQ PCB is based off the Miniscope DAQ v3.2. If you want a housing for it you can 3D print one yourself or get one printed [here](https://www.shapeways.com/product/W36FP33SB/daq-box-fpd-linkv3-2).
+
+* LabMaker's Miniscope (V3/V4) Data Acquisition System: We do not suggest purchasing this option. You are basically paying an additional $600 for a box to go around LabMaker's Miniscope DAQ PCB.
 
 ## Miniscope Assembly Kits and Fully Assembled Miniscopes
 The V4 Miniscope can now be purchased as a fully assembled system or as an Assembly Kit. We do prefer the v4 Miniscope Assembly Kit option over fully assembled options as we feel the process of building a Miniscope yourself is extremely valuable. It helps you understand what goes into the Miniscope, gives your confidence that it won't break (and if it does you can fix it), and might even spur on some ideas for modifying your Miniscope to best fit your experiments.
