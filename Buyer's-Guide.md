@@ -69,7 +69,7 @@ All the Miniscope V4 Baseplates listed below are the variant 2 version of the Ba
 
 ### Coax cable
 
-<img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Buyers-Guide/OEPS_Coax_Cables.PNG">
+<img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Buyers-Guide/OEPS_Coax_Cable.PNG">
 
 * [OEPS's Coax Cable Assembly Kit and Fully Assembled Cable](https://open-ephys.org/miniscope-v4/miniscope-v4-coax-cable-kit)
 
