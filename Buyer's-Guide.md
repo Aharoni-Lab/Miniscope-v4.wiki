@@ -42,12 +42,12 @@ The V4 Miniscope can now be purchased as a fully assembled system or as an Assem
 ### Baseplates
 All the Miniscope V4 Baseplates listed below are the variant 2 version of the Baseplate. If you are getting Miniscope parts from any of the links above then you will always be using the variant 2 Baseplate. This version is compatible with V4 Miniscopes that have an aluminum sleeve around the bottom portion of the Miniscope.
 
-[OEPS's Miniscope V4 Baseplates](https://open-ephys.org/miniscope-v4/miniscope-v4-base-plate-variant-2):
-[Miniscopeparts.com Miniscope V4 Baseplates](https://miniscopeparts.com/products?olsPage=products%2Fv4-variant-2-base-plate-w-pointed-set-screw):
-LabMaker's Miniscope V4 Baseplates:
+* [OEPS's Miniscope V4 Baseplates](https://open-ephys.org/miniscope-v4/miniscope-v4-base-plate-variant-2):
+* [Miniscopeparts.com Miniscope V4 Baseplates](https://miniscopeparts.com/products?olsPage=products%2Fv4-variant-2-base-plate-w-pointed-set-screw):
+* LabMaker's Miniscope V4 Baseplates:
 
 ### Coax cable
-[OEPS's Coax Cable Assembly Kit and Fully Assembled Cable](https://open-ephys.org/miniscope-v4/miniscope-v4-coax-cable-kit)
+* [OEPS's Coax Cable Assembly Kit and Fully Assembled Cable](https://open-ephys.org/miniscope-v4/miniscope-v4-coax-cable-kit)
 
 
 
