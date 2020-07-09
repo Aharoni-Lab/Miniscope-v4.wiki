@@ -16,11 +16,11 @@ You will need a Miniscope Data Acquisition (DAQ) Box to connect your Miniscope t
 
 * [OEPS's Miniscope DAQ v3.3](https://open-ephys.org/miniscope-v4/daq): This Miniscope DAQ supports the previous generation Miniscope (V3.x), the current generation Minsicope (V4), and the open-source [NINscope](https://github.com/ninscope) developed by the Hoogland Lab. OEPS's DAQ includes a programmed and tested DAQ PCB along with a housing for it. **This is our preferred Miniscope DAQ if you need one.** 
 
-OEPS has updated the Minsicope DAQ design (from version 3.2 to version 3.3) to include the following additional features:
-** Doubled, future-proof internal memory
-** Access to one additional IO
-** 5V tolerant digital inputs, which means that you can connect directly to an Arduino or a 5V TTL signal
-** Layout re-design that makes it directly compatible with NINscope 
+  OEPS has updated the Minsicope DAQ design (from version 3.2 to version 3.3) to include the following additional features:
+  * Doubled, future-proof internal memory
+  * Access to one additional IO
+  * 5V tolerant digital inputs, which means that you can connect directly to an Arduino or a 5V TTL signal
+  * Layout re-design that makes it directly compatible with NINscope 
 
 * [LabMaker's Miniscope V4 -DAQ PCB](https://www.labmaker.org/collections/neuroscience/products/miniscope-v4-daq-pcb): All of the Miniscope DAQ PCBs listed on the LabMaker site should be functionally equivalent but the "Miniscope V4 - DAQ PCB" comes pre-programmed to run the V4 Miniscope. This DAQ PCB is based off the Miniscope DAQ v3.2. If you want a housing for it you can 3D print one yourself or get one printed [here](https://www.shapeways.com/product/W36FP33SB/daq-box-fpd-linkv3-2).
 
