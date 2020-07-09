@@ -61,7 +61,7 @@ The V4 Miniscope works with all previously released Miniscope DAQ Boxes and PCBs
 
 Additional information on previous Miniscope systems, surgical procedures, workshop material, and more can be found at [Miniscope.org](miniscope.org).
 
-To stay up-to-date on the Miniscope project consider following [Daniel Aharoni](https://twitter.com/DanielBAharoni) and [the Miniscope Team](https://twitter.com/MiniscopeTeam) on Twitter.
+**To stay up-to-date on the Miniscope project consider following [Daniel Aharoni](https://twitter.com/DanielBAharoni) and [the Miniscope Team](https://twitter.com/MiniscopeTeam) on Twitter.**
 
 **THANKS!**
 
