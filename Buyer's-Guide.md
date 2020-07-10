@@ -16,7 +16,7 @@ You will need a Miniscope Data Acquisition (DAQ) Box to connect your Miniscope t
 
 <img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Buyers-Guide/OEPS_V4_DAQ.PNG">
 
-* [OEPS's Miniscope DAQ v3.3](https://open-ephys.org/miniscope-v4/daq): This Miniscope DAQ supports the previous generation Miniscope (V3.x), the current generation Minsicope (V4), and the open-source [NINscope](https://github.com/ninscope) developed by the Hoogland Lab. OEPS's DAQ includes a programmed and tested DAQ PCB along with a housing for it. **This is our preferred Miniscope DAQ if you need one.** 
+* [OEPS's Miniscope DAQ v3.3](https://open-ephys.org/miniscope-v4/daq) **[Validated by the Miniscope and NINscope Projects]**: This Miniscope DAQ supports the previous generation Miniscope (V3.x), the current generation Minsicope (V4), and the open-source [NINscope](https://github.com/ninscope) developed by the Hoogland Lab. OEPS's DAQ includes a programmed and tested DAQ PCB along with a housing for it. **This is our preferred Miniscope DAQ if you need one.** 
 
   OEPS has updated the Minsicope DAQ design (from version 3.2 to version 3.3) to include the following additional features:
   * Doubled, future-proof internal memory
