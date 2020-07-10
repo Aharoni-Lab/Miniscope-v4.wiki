@@ -32,6 +32,8 @@ You will need a Miniscope Data Acquisition (DAQ) Box to connect your Miniscope t
 
 * [LabMaker's Miniscope V4 -DAQ PCB](https://www.labmaker.org/collections/neuroscience/products/miniscope-v4-daq-pcb): All of the Miniscope DAQ PCBs listed on the LabMaker site should be functionally equivalent but the "Miniscope V4 - DAQ PCB" comes pre-programmed to run the V4 Miniscope. This DAQ PCB is based off the Miniscope DAQ v3.2. If you want a housing for it you can 3D print one yourself or get one printed [here](https://www.shapeways.com/product/W36FP33SB/daq-box-fpd-linkv3-2).
 
+**[The Miniscope Project has validated the v3.2 Miniscope DAQ previously sold by LabMaker but we have not yet validated their DAQ programmed to work with the V4 Miniscope]**
+
 <br clear=all>
 
 * LabMaker's Miniscope (V3/V4) Data Acquisition System: We do not suggest purchasing this option. You are basically paying an additional $600 for a box to go around LabMaker's Miniscope DAQ PCB.
@@ -42,7 +44,7 @@ The V4 Miniscope can now be purchased as a fully assembled system or as an Assem
 ### Miniscope Assembly Kits
 <img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Buyers-Guide/OEPS_V4_Assembly_Kit.PNG">
 
-* [OEPS's Miniscope V4 Assembly Kit](https://open-ephys.org/miniscope-v4/miniscope-v4-assembly-kit):
+* [OEPS's Miniscope V4 Assembly Kit](https://open-ephys.org/miniscope-v4/miniscope-v4-assembly-kit) **[Validated by the Miniscope Project]**: This kit includes everything you need to assembly a fully functional V4 Miniscope. **It is important to note that you will still need to order the coax cable, baseplates, and a DAQ separately.** This Assembly Kit is our preferred mention for labs to get up and running with the V4 Miniscope. While it will take time for you to build a V4 Miniscope yourself (should just under a day for your first time and under an hour once you know what you are doing) we feel the experience and knowledge you gain more than makes up for the time you will need to put in.
 
 <br clear=all>
 
@@ -61,8 +63,8 @@ All the Miniscope V4 Baseplates listed below are the variant 2 version of the Ba
 
 <img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Buyers-Guide/OEPS_Baseplates.PNG">
 
-* [OEPS's Miniscope V4 Baseplates](https://open-ephys.org/miniscope-v4/miniscope-v4-base-plate-variant-2):
-* [Miniscopeparts.com Miniscope V4 Baseplates](https://miniscopeparts.com/products?olsPage=products%2Fv4-variant-2-base-plate-w-pointed-set-screw):
+* [OEPS's Miniscope V4 Baseplates](https://open-ephys.org/miniscope-v4/miniscope-v4-base-plate-variant-2) **[Validated by the Miniscope Project]**:
+* [Miniscopeparts.com Miniscope V4 Baseplates](https://miniscopeparts.com/products?olsPage=products%2Fv4-variant-2-base-plate-w-pointed-set-screw) **[Validated by the Miniscope Project]**:
 * LabMaker's Miniscope V4 Baseplates:
 
 <br clear=all>
@@ -71,7 +73,7 @@ All the Miniscope V4 Baseplates listed below are the variant 2 version of the Ba
 
 <img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Buyers-Guide/OEPS_Coax_Cable.PNG">
 
-* [OEPS's Coax Cable Assembly Kit and Fully Assembled Cable](https://open-ephys.org/miniscope-v4/miniscope-v4-coax-cable-kit)
+* [OEPS's Coax Cable Assembly Kit and Fully Assembled Cable](https://open-ephys.org/miniscope-v4/miniscope-v4-coax-cable-kit) **[Validated by the Miniscope Project]**:
 
 <br clear=all>
 
