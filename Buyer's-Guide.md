@@ -30,7 +30,7 @@ You will need a Miniscope Data Acquisition (DAQ) Box to connect your Miniscope t
 
 <img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Buyers-Guide/LabMaker_DAQ_PCB.PNG">
 
-* [LabMaker's Miniscope V4 -DAQ PCB](https://www.labmaker.org/collections/neuroscience/products/miniscope-v4-daq-pcb): All of the Miniscope DAQ PCBs listed on the LabMaker site should be functionally equivalent but the "Miniscope V4 - DAQ PCB" comes pre-programmed to run the V4 Miniscope. This DAQ PCB is based off the Miniscope DAQ v3.2. If you want a housing for it you can 3D print one yourself or get one printed [here](https://www.shapeways.com/product/W36FP33SB/daq-box-fpd-linkv3-2).
+* [LabMaker's Miniscope V4 -DAQ PCB](https://www.labmaker.org/collections/neuroscience/products/miniscope-v4-daq-pcb): All of the Miniscope DAQ PCBs listed on the LabMaker site should be functionally equivalent but the "Miniscope V4 - DAQ PCB" comes pre-programmed to run the V4 Miniscope. This DAQ PCB is based off the Miniscope DAQ v3.2. If you want a housing for it you can 3D print one yourself or get one printed [here](https://www.shapeways.com/product/W36FP33SB/daq-box-fpd-linkv3-2?key=87d91ef60375b2e47acf68ae23f7cb08).
 
 **[The Miniscope Project has validated the v3.2 Miniscope DAQ previously sold by LabMaker but we have not yet validated their DAQ programmed to work with the V4 Miniscope]**
 
