@@ -11,6 +11,9 @@ We have worked hard to make Miniscope assembly as easy and error-proof as possib
 
 TODO: Add assembly video tutorial
 
+**A soldering guide for the U.FL coax cable connector is at the bottom of this page.**
+
+
 ## Tips Before Getting Started
 * Keep lenses, filters, and imaging sensor as clean as possible. Use lint free filter paper or Kimwipes for cleaning if needed. Optical surfaces closer to the image and object planes are the most critical to keep clean.
 * Try not to kink the flexibly portions of the Rigid-Flex PCB. All bends should be smooth and gentle.
