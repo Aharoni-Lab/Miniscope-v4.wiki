@@ -154,10 +154,13 @@ TODO: Add pictures for all these steps.
 
 ## U.FL Coax Cable Soldering
 A more detailed guide is on its way but until then we have a short guide below.
-<img align="right" width="150" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Assembly/U_FL_Render.png">
 
-<img align="right" width="150" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Assembly/U_FL_Connector.png">
+<img align="right" width="250" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Assembly/U_FL_Connector.png">
 You will need to solder the inner conductor of the coax cable to the small pin sticking out of the back of the U.FL connector. The braided shield of the coax cable can be soldered to any other part of the metal housing of the U.FL connector. **Make sure to check for shorts between the inner and outer conductors of the coax cable before plugging it in to a Miniscope DAQ**
+
+<p align="center">
+  <img width="600" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Assembly/U_FL_Render.png">
+</p>
 
 <br clear=all>
 
