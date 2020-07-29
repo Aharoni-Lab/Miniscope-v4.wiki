@@ -161,6 +161,8 @@ A more detailed guide is on its way but until then we have a short guide below.
 <img align="right" width="250" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Assembly/U_FL_Connector.png">
 You will need to solder the inner conductor of the coax cable to the small pin sticking out of the back of the U.FL connector. The braided shield of the coax cable can be soldered to any other part of the metal housing of the U.FL connector. **Make sure to check for shorts between the inner and outer conductors of the coax cable before plugging it in to a Miniscope DAQ**
 
+The U.FL connector is not meant for many repeated connects and disconnects so we suggest treating this as a fixed connection that doesn't get disconnected unless the coax cable needs to be replaced. Along with avoiding many connects/disconnects you also want to try to avoid the connector rotating. We suggest adding a drop of flexible epoxy between the coax cable and PCB (avoiding getting epoxy inside the connector) once the cable is connected to the V4 Miniscope. This will secure the coax cable to the Miniscope but still allow for its removal if necessary.
+
 <p align="center">
   <img width="600" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Assembly/U_FL_Render.png">
 </p>
