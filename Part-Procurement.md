@@ -110,6 +110,13 @@ Contact Dick Steward (dstewart@chroma.com) to get a quote from Chroma.
 
 ### Individual Components: Coaxial Cable and Connectors
 
+Any 50ohm coaxial cable will work with the Miniscope system but we recommend using a thin flexible coax cable. It is also important to note, the thinner the coax cable the shorter the maximum cable length can be. This is due to two things, thinner cables have a higher resistivity which causes a larger voltage drop across the cable and thinner cables have more signal attenuation at high frequencies.
+
+Quantity | Vendor | Part Number | Description
+--- | --- | --- | ---
+~10ft | Cooner Wire | CW2040-3650SR | This is our recommended coax cable. It is 1.1mm in diameter and both strong and flexible
+~5ft | Mouser | 538-50MCX-37 | This is an extremely thin coax cable. Generally it will work up to about 5ft in length.
+
 ### Individual Components: Screws and Glue/Epoxy
 
 ## Helpful Tools
