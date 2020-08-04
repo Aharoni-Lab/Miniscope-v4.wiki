@@ -121,7 +121,7 @@ Quantity | Vendor | Part Number | Description
 
 The Miniscope used M1 thread-forming screws for assembly. We recommend using part number 96817A704 from McMaster Carr. 
 
-You can use a T2 Torx driver to screw and unscrew these M1 screws. We use part number 96817A704 from McMaster Carr for this.
+You can use a T2 Torx driver to screw and unscrew these M1 screws. We use part number 52995A24 from McMaster Carr for this.
 
 We glue/epoxy the Rigid-Flex PCB onto the Miniscope. While modifications can be made to mount the Rigid-Flex PCB with screws and/or brackets, glue/epoxy has worked well for us it can completely seal the image sensor area and can also be removed if replacing or repairing parts is needed. Generally try to avoid using Cyanoacrolate glues (super glues) as they can cause plastics to become brittle and out-gas a hazy coating over optical surfaces. That being said, Loctite 444 has worked well as long as it is allowed to cure in an open space for a few days. We suggest using the follow (slightly ordered by our preference):
 
