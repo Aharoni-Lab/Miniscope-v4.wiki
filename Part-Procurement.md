@@ -8,7 +8,7 @@ In this repository we have included everything you need to source, fabricate, an
 
 # Part Procurement Guide
 
-By the time you reach the end of this guide, you will have ordered or purchased everything needed to assemble and use a V4 Miniscope. 
+By the time you reach the end of this guide, you will have ordered or purchased everything needed to assemble and use a V4 Miniscope. You should cross-reference the [[Parts List]] page as there likely is some complimentary information there.
 
 ## Computer
 
