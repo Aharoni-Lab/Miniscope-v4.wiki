@@ -44,7 +44,7 @@ Make sure the on-board microcontroller has been programmed with the more recent 
 
 Inspect the Miniscope body parts and clean out any pieces of plastic/resin.
 
-### Step 2: Press-fit of the 4mm diameter achromatic tube lens into the Emission Module.
+### Step 2: Press-fit of the 4mm diameter achromatic tube lens into the Emission Module. There is an inner lip in the emission module that will act as a hard stop from the 4mm diameter lens. You should be able to see that the back side of the lens is sitting against this inner lip through the dichroic slot.
 
 <img align="right" width="150" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Assembly/Steps/Step2.png">
 
@@ -58,7 +58,7 @@ If this lens is flipped around you will still be able to image but you will have
 
 <img align="right" width="150" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Assembly/Steps/Step3.png">
 
-Make sure the coated side of the dichroic is facing towards the incoming light. This means it should be facing down toward the Objective Module.
+Make sure the coated side of the dichroic is facing towards the incoming light. This means it should be facing down toward the Objective Module. The orientation of the filters and lenses are indicated in the figure above. Note the arrows on the side of the filters.
 
 <br clear=all>
 
@@ -66,7 +66,7 @@ Make sure the coated side of the dichroic is facing towards the incoming light. 
 
 <img align="right" width="150" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Assembly/Steps/Step4.png">
 
-The coated side of this filter should be facing the hole for the LED. It is important to not scratch or chip this filter... a bit of dirt isn't an issue though.
+The coated side of this filter should be facing the hole for the LED (The arrow on the side of the lens will point toward the LED). The face of the filter will be flush with the face of the excitation Module. It is important to not scratch or chip this filter... a bit of dirt isn't an issue though.
 
 <br clear=all>
 
@@ -78,9 +78,11 @@ This lens has the tendency to fall out during 'Step 6' so be careful. If when im
 
 <br clear=all>
 
-### Step 6: Attach the Excitation Module to the Emission Module using M1 self-threading screws.
+### Step 6: Attach the Excitation Module to the Emission Module using M1 self-threading screws. 
 
 <img align="right" width="150" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Assembly/Steps/Step6a.png">
+
+You will likely need a Torx-2 torx wrench.
 
 <br clear=all>
 
@@ -93,6 +95,8 @@ This lens has the tendency to fall out during 'Step 6' so be careful. If when im
 <img align="right" width="150" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Assembly/Steps/Step7.png">
 
 The less curved side of these lenses should both face down towards where the brain will end up being. We usually set each lens on filter paper on a table and then press the Objective Module onto the lens. Do this twice and you will have both lenses pressed into the Objective Module with the bottom lens flush with the bottom of the Objective. 
+
+If the fit of these lenses seems too tight, you may damage a lens when pressing it into the housing. In this case you can slightly open up the hole with a 3mm diameter reamer or contact the supplier of your V4 Miniscope.
 
 By mix and matching the focal lengths of these lenses, you are able to choose a range of working distances and field-of-view sizes. More information on this can be found on the [[Lens Configurations]] page.
 
