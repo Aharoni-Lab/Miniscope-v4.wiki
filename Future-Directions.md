@@ -7,3 +7,5 @@ We have a lot of projects currently in development using the V4 Miniscope as a b
 * Large FOV Miniscope
 * Mini Macroscope
 * Miniscope with integrated Ephys
+* Integrated DeepLabCut-Live
+* Real-time image processing
