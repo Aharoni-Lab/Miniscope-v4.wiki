@@ -30,4 +30,4 @@ The board contains the following
   <img width="600" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/PCB/PCB_Labeled.PNG">
 </p>
 
-For information about programming the microscontroller, visit the [[MCU Programming]] page.
+For information about programming the microcontroller, visit the [[MCU Programming]] page.
