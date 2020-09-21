@@ -29,3 +29,4 @@ The V4 Miniscope works with the previously released Miniscope DAQ PCB/Box. To us
   <img width="600" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/DAQ/BootMode.png">
 </p>
 You can find out more about the Miniscope DAQ Hardware on the Miniscope.org website [here](http://miniscope.org/index.php/Data_Acquisition_Box).
+
