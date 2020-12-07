@@ -4,7 +4,7 @@ Version 4 Miniscopes with version numbers under v4.40 (these include v4.34 and v
 
 https://github.com/Aharoni-Lab/Miniscope-v4/tree/master/Miniscope-v4-Denoising-Notebook
 
-<img align="right" width="150" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Denoise/Denoising Notebook Example.png">
+<img align="right" width="150" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Denoise/Denoising Notebook Example.PNG">
 
 <br clear=all>
 
