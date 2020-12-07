@@ -18,6 +18,15 @@ This notebook also can change which codec and compression is used to re-save Min
 
 ## Hardware Hot Fix 
 
+While the denoising Jupyter Notebook does a good job removing the main sources of imaging noise, we also wanted to develop a solution that removes the noise at its source. The [VDD_PIX Hot Fix PCB](https://github.com/Aharoni-Lab/Miniscope-v4/tree/master/Miniscope-v4-VDD-PIX-FC/Miniscope-v4-VDD-PIX-FC) is a small flex printed circuit that can retrofit any previous V4 Miniscope to directly remove the source of row noise. This modification adds a separate voltage regulator for the CMOS image sensor's voltage reference, isolating it from the noise of the electrowetting lens driver.
+
+VDD_PIX Hot Fix PC Specs:
+* 2 layer flex PC
+* PC thickness isn't too important. Use something standard.
+* We have used OSHPark as well as PCBWay to get these made and were happy with both.
+
+Below shows (left) a render of the Hot Fix Flex PC, (middle) which component needs to be removed on the V4 Rigid-Flex PCB, and (right) how to mount and connect the printed circuit to the V4 Miniscope PCB. Adding this modification does require a bit of delicate soldering but as long as you are careful it shouldn't put the V4 Rigid-Flex PCB at risk.
+
 <p align="center">
   <img width="600" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Denoise/VDD_PIX_Hot_Fix_PCB.png">
 </p>
