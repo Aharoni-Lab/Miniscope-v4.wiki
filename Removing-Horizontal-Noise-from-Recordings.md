@@ -5,7 +5,8 @@ This noise shows up due to less than adequate noise rejection of one of the on-b
 Miniscopes with version v4.40 and later will include the denoising hardware modification natively on their Rigid-Flex PCB so no additional denoising solution should be needed.
 
 == Denoising Jupyter Notebook
-We have written a simple [[Miniscope Denoising Jupyter Notebook](https://github.com/Aharoni-Lab/Miniscope-v4/tree/master/Miniscope-v4-Denoising-Notebook)]  to walk users through the process of denoising their already recorded Miniscope videos. This notebook explains what it is doing and why it is doing it as well as provides visualizations of each step in the process.
+
+We have written a simple [Miniscope Denoising Jupyter Notebook](https://github.com/Aharoni-Lab/Miniscope-v4/tree/master/Miniscope-v4-Denoising-Notebook)  to walk users through the process of denoising their already recorded Miniscope videos. This notebook explains what it is doing and why it is doing it as well as provides visualizations of each step in the process.
 
 This notebook also can change which codec and compression is used to re-save Miniscope data.
 
