@@ -1,5 +1,7 @@
 We currently recommend using the following combination of packages for Miniscope analysis:
 
+*[[Removing Horizontal Noise from Recordings]] provides information and a link to a short Python Jupyter Notebook we wrote to remove the main sources of noise in V4 Miniscope imaging data. Miniscope versions v4.40 isolate the source of this noise in hardware so the denoising Jupyter Notebook shouldn't be needed for those versions of the system.
+
 *Image Registration: [NoRMCorre](https://github.com/flatironinstitute/NoRMCorre) or  [Dario Ringach's recursive image registration algorithm](https://scanbox.wordpress.com/2014/03/20/recursive-image-alignment-and-statistics/). NoRMCorre can correct for both local and global rigid motion while Dario's approach works just on a global level.
 
 *Neuron segmentation and activity extraction: [CNMF-E](https://github.com/zhoupc/CNMF_E) works extremely well for Miniscope imaging. It can denoise, demix, and deconvolve neural activity.
