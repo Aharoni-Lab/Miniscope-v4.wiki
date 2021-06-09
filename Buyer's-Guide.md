@@ -31,13 +31,9 @@ You will need a Miniscope Data Acquisition (DAQ) Box to connect your Miniscope t
 
 <img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Buyers-Guide/LabMaker_DAQ_PCB.PNG">
 
-* [LabMaker's Miniscope V4 -DAQ PCB](https://www.labmaker.org/collections/neuroscience/products/miniscope-v4-daq-pcb): All of the Miniscope DAQ PCBs listed on the LabMaker site should be functionally equivalent but the "Miniscope V4 - DAQ PCB" comes pre-programmed to run the V4 Miniscope. This DAQ PCB is based off the Miniscope DAQ v3.2. If you want a housing for it you can 3D print one yourself or get one printed [here](https://www.shapeways.com/product/W36FP33SB/daq-box-fpd-linkv3-2?key=87d91ef60375b2e47acf68ae23f7cb08).
-
-**[The Miniscope Project has validated the v3.2 Miniscope DAQ previously sold by LabMaker but we have not yet validated their DAQ programmed to work with the V4 Miniscope]**
+* [LabMaker's Miniscope V4 -DAQ PCB](https://www.labmaker.org/collections/neuroscience/products/miniscope-v4-daq-pcb) **[Validated by the Miniscope Project]** All of the Miniscope DAQ PCBs listed on the LabMaker site should be functionally equivalent but the "Miniscope V4 - DAQ PCB" comes pre-programmed to run the V4 Miniscope. This DAQ PCB is based off the Miniscope DAQ v3.2. If you want a housing for it you can 3D print one yourself or get one printed [here](https://www.shapeways.com/product/W36FP33SB/daq-box-fpd-linkv3-2?key=87d91ef60375b2e47acf68ae23f7cb08).
 
 <br clear=all>
-
-* LabMaker's Miniscope (V3/V4) Data Acquisition System: We do not suggest purchasing this option. You are basically paying an additional $600 for a box to go around LabMaker's Miniscope DAQ PCB.
 
 ## Miniscope Assembly Kits and Fully Assembled Miniscopes
 The V4 Miniscope can now be purchased as a fully assembled system or as an Assembly Kit. We do prefer the v4 Miniscope Assembly Kit option over fully assembled options as we feel the process of building a Miniscope yourself is extremely valuable. It helps you understand what goes into the Miniscope, gives your confidence that it won't break (and if it does you can fix it), and might even spur on some ideas for modifying your Miniscope to best fit your experiments.
@@ -49,11 +45,15 @@ The V4 Miniscope can now be purchased as a fully assembled system or as an Assem
 
 <br clear=all>
 
+* [LabMaker's Miniscope V4 Assembly Kit](https://www.labmaker.org/collections/neuroscience/products/miniscope-v4-complete-set-of-components): This kit should include everything you need to assembly a fully functional V4 Miniscope. It has **not** been validated or tested by the Miniscope Team.
+
+<br clear=all>
+
 ### Fully Asembled Miniscopes
 
 <img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Buyers-Guide/Assembled_V4.PNG">
 
-* [OEPS's Assembled V4 Miniscope](https://open-ephys.org/miniscope-v4/miniscope-v4):
+* [OEPS's Assembled V4 Miniscope](https://open-ephys.org/miniscope-v4/miniscope-v4) **[Validated by the Miniscope Project]**:
 * [LabMaker's Assembled V4 Miniscope](https://www.labmaker.org/collections/neuroscience/products/miniscope-v4):
 
 <br clear=all>
@@ -65,8 +65,8 @@ All the Miniscope V4 Baseplates listed below are the variant 2 version of the Ba
 <img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Buyers-Guide/OEPS_Baseplates.PNG">
 
 * [OEPS's Miniscope V4 Baseplates](https://open-ephys.org/miniscope-v4/miniscope-v4-base-plate-variant-2) **[Validated by the Miniscope Project]**:
-* [Miniscopeparts.com Miniscope V4 Baseplates](https://miniscopeparts.com/products?olsPage=products%2Fv4-variant-2-base-plate-w-pointed-set-screw) **[Validated by the Miniscope Project]**:
-* LabMaker's Miniscope V4 Baseplates:
+* [Miniscopeparts.com Miniscope V4 Baseplates](https://miniscopeparts.com/products?olsPage=products%2Fv4-variant-2-base-plate-w-pointed-set-screw) **[Validated by the Miniscope Project]**: All items sold by this website have been fully validated by the Miniscope Team and the machinist that runs the site has worked with us since the beginning of the Miniscope project.
+* [LabMaker's Miniscope V4 Baseplates](https://www.labmaker.org/products/miniscope-v4-base-plates-variant-2-pack-of-5): There is a chance these are not fully compatible with Miniscopes/baseplates from OEPS or Miniscopeparts.com
 
 <br clear=all>
 
@@ -75,6 +75,7 @@ All the Miniscope V4 Baseplates listed below are the variant 2 version of the Ba
 <img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/Buyers-Guide/OEPS_Coax_Cable.PNG">
 
 * [OEPS's Coax Cable Assembly Kit and Fully Assembled Cable](https://open-ephys.org/miniscope-v4/miniscope-v4-coax-cable-kit) **[Validated by the Miniscope Project]**:
+* [LabMaker's Coax Cable Assembly Kit and Fully Assembled Cable](https://www.labmaker.org/products/miniscope-v4-coaxial-cable-assembly):
 
 <br clear=all>
 
