@@ -9,7 +9,12 @@ In this repository we have included everything you need to source, fabricate, an
 
 This guide is broken up into 3 sections: Miniscope DAQs, Miniscope Assembly Kits and fully assembled Miniscopes, and other Miniscope Accessories. We will provide details and opinions on what is currently available to purchase through online stores.
 
-**Note:** Currently, we suggest researchers use [OEPS](https://open-ephys.org/miniscope-v4) to purchase everything they need for Miniscope experiments. The Miniscope team has worked closely with Open Ephys Production Site (OEPS) since 2019 to develop a road-map for what we think will be the future of open-source tool development, dissemination, and distribution. OEPS is strongly committed to advancing open-source tools and helping the global neuroscience community. Additionally, OEPS stands behind all the items on their site with warranties and support. Below, we provide all purchasing options currently known to us but if you are interested in supporting the Miniscope project and, more broadly, continued open-source tool development/distribution we highly suggest you consider the OEPS purchasing options.
+**_Note:_** Currently, we suggest researchers use [OEPS](https://open-ephys.org/miniscope-v4) to purchase everything they need for Miniscope experiments. The Miniscope team has worked closely with Open Ephys Production Site (OEPS) since 2019 to develop a road-map for what we think will be the future of open-source tool development, dissemination, and distribution. OEPS is strongly committed to advancing open-source tools and helping the global neuroscience community. Additionally, OEPS stands behind all the items on their site with warranties and support. Below, we provide all purchasing options currently known to us but if you are interested in supporting the Miniscope project and, more broadly, continued open-source tool development/distribution we highly suggest you consider the OEPS purchasing options.
+
+If you need just some of the individual machined components (housings, baseplates) you should also check out [MiniscopeParts.com](https://miniscopeparts.com/). The Miniscope Team has worked closely with the machinist that runs the site since the beginning of the Miniscope Project and everything sold on the site has been validated by us and is compatible with OEPS devices. The machinist does a lot of pro bono prototyping work for the Miniscope project, so purchasing items from this site also supports the Miniscope project.
+
+***
+
 
 ## Miniscope DAQs
 
