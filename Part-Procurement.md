@@ -27,7 +27,7 @@ The Github Repo for the Miniscope DAQ v3.2 can be found [here](https://github.co
 
 Most users do not have a need to modify the DAQ and would prefer directly purchasing an assembled, programmed, and tested Miniscope DAQ. Below are link(s) to distribution companies that keep a stock of fully assembled Miniscope DAQs:
 
-* [Updated Minsicope DAQ from OEPS](https://open-ephys.org/miniscope-v4/daq). This is our preferred DAQ as it comes with a few additional improvements over the Miniscope DAQ v3.2. These improvements can be found on the OEPS site.
+* [Updated Minsicope DAQ from OEPS](https://open-ephys.org/miniscope-daqs). This is our preferred DAQ as it comes with a few additional improvements over the Miniscope DAQ v3.2. These improvements can be found on the OEPS site.
 * [Miniscope DAQ PCB from LabMaker](https://www.labmaker.org/collections/neuroscience/products/daq-pcb). LabMaker also sells a Miniscope DAQ in a box for substantially more. We suggest only getting the assembled and tested PCB from them and find a Miniscope DAQ box elsewhere. One place to get a 3D printed DAQ box is [here](https://www.shapeways.com/product/W36FP33SB/daq-box-fpd-linkv3-2).
 
 ## V4 Miniscope Components
