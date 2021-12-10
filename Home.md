@@ -59,6 +59,8 @@ The V4 Miniscope works with all previously released Miniscope DAQ Boxes and PCBs
 
 ### Additional Information
 
+[Video recordings of our latest 2021 Virtual Miniscope Workshop](https://sites.google.com/metacell.us/miniscope-workshop-2021).
+
 Additional information, including [surgical procedures](http://miniscope.org/index.php/Surgery_Protocol), [workshop materials](http://miniscope.org/index.php/Online_Workshop),  and [previous Miniscope versions](http://miniscope.org/index.php/Guides_and_Tutorials) can be found at [Miniscope.org](miniscope.org).
 
 **To stay up-to-date on the Miniscope project consider following [Daniel Aharoni](https://twitter.com/DanielBAharoni) and [the Miniscope Team](https://twitter.com/MiniscopeTeam) on Twitter.**
