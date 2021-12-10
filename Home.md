@@ -1,7 +1,7 @@
 
 # Welcome to the Miniscope-v4 wiki!
 
-**[[Miniscope V4 Wiki](https://github.com/Aharoni-Lab/Miniscope-v4/wiki)] [[Miniscope DAQ Software Wiki](https://github.com/Aharoni-Lab/Miniscope-DAQ-QT-Software/wiki)] [[Miniscope DAQ Firmware Wiki](https://github.com/Aharoni-Lab/Miniscope-DAQ-Cypress-firmware/wiki)]**
+**[[Miniscope V4 Wiki](https://github.com/Aharoni-Lab/Miniscope-v4/wiki)] [[Miniscope DAQ Software Wiki](https://github.com/Aharoni-Lab/Miniscope-DAQ-QT-Software/wiki)] [[Miniscope DAQ Firmware Wiki](https://github.com/Aharoni-Lab/Miniscope-DAQ-Cypress-firmware/wiki)] [2021 Virtual Miniscope Workshop Videos](https://sites.google.com/metacell.us/miniscope-workshop-2021)**
 
 <p align="center">
   <img width="600" src="https://github.com/Aharoni-Lab/Miniscope-v4/blob/master/img/V4.PNG">
